@@ -17,7 +17,9 @@ sys.path.insert(0, str(PROJECT_ROOT))
 
 import audience_timing_optimizer as opt_mod  # noqa: E402
 import check_channel_alarm as alarm_mod  # noqa: E402
-import cleanup_published_storage as cleanup_mod  # noqa: E402
+import cleanup_published_storage as cleanup_mod
+import script_enhancer as se_mod
+import youtube_growth_optimizer as ygo_mod  # noqa: E402
 import cloud_run_next as runner_mod  # noqa: E402
 import generate_long as long_gen  # noqa: E402
 import generate_short as short_gen  # noqa: E402
@@ -103,8 +105,21 @@ class TestShortLongAndUploader(unittest.TestCase):
             s_mp4, _ = asyncio.run(short_gen.run_pipeline(str(sc), str(tmp_dir / "s_out"), offline=True))
             l_mp4, l_thumb, _ = asyncio.run(long_gen.run_pipeline(str(lc), str(tmp_dir / "l_out"), offline=True))
             self.assertEqual((_probe_streams(Path(s_mp4))["width"], _probe_streams(Path(s_mp4))["height"]), (1080, 1920))
+            self.assertTrue((tmp_dir / "s_out" / "thumbnail.jpg").is_file())
             self.assertEqual((_probe_streams(Path(l_mp4))["width"], _probe_streams(Path(l_mp4))["height"]), (1920, 1080))
             self.assertTrue(os.path.isfile(l_thumb))
+
+    def test_script_enhancer_and_growth_optimizer_mock(self) -> None:
+        raw_short = json.loads((PROJECT_ROOT / "cloud_topics_bank.json").read_text(encoding="utf-8"))[0]
+        raw_short["seed"] = 2
+        enriched = se_mod.enhance_short_config(raw_short)
+        self.assertIn("wild", enriched["beats"]["hook"]["text"].lower())
+        self.assertIn("?", enriched["beats"]["cta"]["text"])
+        self.assertEqual(enriched["template_id"], 2)
+
+        new_t = ygo_mod.generate_curiosity_title("Ibex Climbs Cliffs #shorts", ["Ibex Climbs Cliffs #shorts"], lang="en", is_short=True)
+        self.assertNotEqual(new_t, "Ibex Climbs Cliffs #shorts")
+        self.assertLessEqual(len(new_t), 95)
 
     def test_upload_video_mock(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:

@@ -10,7 +10,11 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 TOKEN_META_PATH = os.path.join(ROOT, "token_meta.json")
 TARGET_HANDLE = "@WildWondersDaily_Suraj"
 TARGET_CHANNEL_ID = "UCDjUnkht0HUXCnyEJghBgpA"
-SCOPES = ["https://www.googleapis.com/auth/youtube.upload", "https://www.googleapis.com/auth/youtube.readonly"]
+SCOPES = [
+    "https://www.googleapis.com/auth/youtube.upload",
+    "https://www.googleapis.com/auth/youtube.readonly",
+    "https://www.googleapis.com/auth/youtube.force-ssl",
+]
 
 
 def record_token_meta(mode: str = "production", meta_path: str = TOKEN_META_PATH, secret_prefix: str = "", token_file: str = "yt_token.json", repo: str = "slnsurajkrsuman-maker/wildwondersdaily-suraj"):
