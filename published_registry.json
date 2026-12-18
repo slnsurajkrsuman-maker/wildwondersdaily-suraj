@@ -12,6 +12,17 @@
       "publish_verified": true,
       "verified_via": "youtube_videos_insert_api",
       "published_at_utc": "2026-12-18T16:56:40.178368+00:00"
+    },
+    {
+      "topic_id": "wwd_snow_leopard_ghost",
+      "mode": "short",
+      "yt_title": "Why Snow Leopards Are Called the Ghosts of the Mountains",
+      "youtube_video_id": "uoqBOaBY7rs",
+      "youtube_url": "https://www.youtube.com/watch?v=uoqBOaBY7rs",
+      "privacy": "public",
+      "publish_verified": true,
+      "verified_via": "youtube_videos_insert_api",
+      "published_at_utc": "2026-12-18T19:19:42.988963+00:00"
     }
   ]
 }
