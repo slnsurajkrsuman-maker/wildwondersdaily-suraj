@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+output/
+ready-to-upload/
+ready-to-upload-long/
+tmp/
+.env
+client_secret*.json
+yt_token*.json
+token*.json
+*.mp4
+*.mp3
+*.wav

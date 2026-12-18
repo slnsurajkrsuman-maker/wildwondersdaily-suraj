@@ -1,0 +1,101 @@
+name: Daily YouTube Shorts Cloud Automation
+
+on:
+  schedule:
+    # Profile: Global Wildlife Prime (India Night + Europe Evening + US Morning/Midday)
+    # Slot 1: 14:30 UTC (8:00 PM IST / 9:30 AM EST)
+    - cron: '30 14 * * *'
+    # Slot 2: 18:30 UTC (12:00 AM IST / 1:30 PM EST)
+    - cron: '30 18 * * *'
+    # Slot 3: 01:00 UTC (6:30 AM IST / 8:00 PM EST)
+    - cron: '0 1 * * *'
+  workflow_dispatch:
+    inputs:
+      privacy:
+        description: "Upload privacy status (auto uses repo variable YT_PRIVACY)"
+        required: false
+        default: "auto"
+        type: choice
+        options:
+          - auto
+          - public
+          - unlisted
+          - private
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  generate-and-upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Check adaptive 2-3 Shorts retention gate
+        id: gate
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            python performance_gate.py --force
+          else
+            python performance_gate.py
+          fi
+
+      - name: Install FFmpeg and typography fonts
+        if: steps.gate.outputs.should_run == 'true'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-freefont-ttf fonts-noto-core
+
+      - name: Install Python dependencies
+        if: steps.gate.outputs.should_run == 'true'
+        run: |
+          pip install --no-cache-dir -r requirements.txt
+
+      - name: Generate Wildlife Short & Upload to @WildWondersDaily_Suraj
+        if: steps.gate.outputs.should_run == 'true'
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          YT_PRIVACY: ${{ (github.event.inputs.privacy != '' && github.event.inputs.privacy != 'auto' && github.event.inputs.privacy) || vars.YT_PRIVACY || 'private' }}
+        run: |
+          python cloud_run_next.py --mode short
+
+      - name: Upload rendered Short & metadata Artifact
+        if: steps.gate.outputs.should_run == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: youtube-short-wildwonders-${{ github.run_number }}
+          path: |
+            ready-to-upload/**/short.mp4
+            ready-to-upload/**/youtube_upload_pack.md
+          retention-days: 1
+
+      - name: Commit updated topic state & duplicate prevention ledger
+        if: steps.gate.outputs.should_run == 'true'
+        run: |
+          git config user.name "wildwonders-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add cloud_topics_state.json published_registry.json
+          git commit -m "chore: update generated short topic state & published registry" || echo "No state change"
+          git pull --rebase origin main || true
+          git push || echo "Skip push if no changes"
+
+      - name: Raise instant failure alarm on GitHub
+        if: failure()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh issue create \
+            --repo "${{ github.repository }}" \
+            --title "[FAILURE ALERT] WildWonders Shorts workflow failed (run ${{ github.run_id }})" \
+            --body "Daily Shorts automation for @WildWondersDaily_Suraj failed on event \`${{ github.event_name }}\`.\n\nInspect logs: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" || true

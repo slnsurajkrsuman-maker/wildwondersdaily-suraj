@@ -1,0 +1,28 @@
+{
+  "channel_id": "UCDjUnkht0HUXCnyEJghBgpA",
+  "handle": "@WildWondersDaily_Suraj",
+  "last_checked": "2026-12-18",
+  "timing_profile": "global_wildlife",
+  "daily_shorts_mode": "auto",
+  "baseline_shorts_per_day": 2,
+  "max_shorts_per_day": 3,
+  "boost_rules": {
+    "min_shorts_avg_view_pct": 70.0,
+    "min_engagement_rate_pct": 4.0
+  },
+  "observed_metrics": {
+    "lifetime_views": 6,
+    "estimated_minutes_watched": 0,
+    "avg_view_duration_sec": 0,
+    "overall_avg_view_pct": 0.0,
+    "shorts_feed_avg_view_pct": 0.0,
+    "shorts_feed_views": 0,
+    "yt_search_avg_view_pct": 0.0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "engagement_rate_pct": 0.0,
+    "subscribers": 71
+  },
+  "decision_note": "Target audience: Global Wildlife & Animal Science (English). Run 2 Shorts/day (14:30 UTC / 8:00 PM IST & 18:30 UTC / 12:00 AM IST) + Tue/Thu/Sat 17:00 UTC Long Documentaries until Shorts retention crosses 70%+, then auto-unlock 3rd daily slot (01:00 UTC)."
+}
