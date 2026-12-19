@@ -34,6 +34,17 @@
       "publish_verified": true,
       "verified_via": "youtube_videos_insert_api",
       "published_at_utc": "2026-12-19T15:01:08.278599+00:00"
+    },
+    {
+      "topic_id": "wwd_long_01_extreme_mountain_survivors",
+      "mode": "long",
+      "yt_title": "How Extreme Animals Survive Cliffs, Ice, and 240 MPH Dives",
+      "youtube_video_id": "XrZWR9m6kQA",
+      "youtube_url": "https://www.youtube.com/watch?v=XrZWR9m6kQA",
+      "privacy": "public",
+      "publish_verified": true,
+      "verified_via": "youtube_videos_insert_api",
+      "published_at_utc": "2026-12-19T17:24:24.051537+00:00"
     }
   ]
 }
