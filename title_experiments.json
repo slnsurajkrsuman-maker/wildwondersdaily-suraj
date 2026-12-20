@@ -1,3 +1,28 @@
 {
-  "videos": {}
+  "videos": {
+    "S4-2JAApd3s": {
+      "tried_titles": [
+        "Why an Octopus Has 3 Hearts, 9 Brains, and Blue Blood",
+        "Why 99% Miss This: Why an Octopus Has 3 Hearts, 9 Brains, and Blue Blood"
+      ],
+      "last_updated_utc": "2026-12-20T10:07:49.826644+00:00",
+      "views_at_rewrite": 0
+    },
+    "8edWFC4IPs0": {
+      "tried_titles": [
+        "The Shocking Truth About Polar Bear Fur and Skin",
+        "Why 99% Miss This: The Shocking Truth About Polar Bear Fur and Skin"
+      ],
+      "last_updated_utc": "2026-12-20T10:07:49.826644+00:00",
+      "views_at_rewrite": 0
+    },
+    "uoqBOaBY7rs": {
+      "tried_titles": [
+        "Why Snow Leopards Are Called the Ghosts of the Mountains",
+        "Why 99% Miss This: Why Snow Leopards Are Called the Ghosts of the Mountains"
+      ],
+      "last_updated_utc": "2026-12-20T10:07:49.826644+00:00",
+      "views_at_rewrite": 0
+    }
+  }
 }
