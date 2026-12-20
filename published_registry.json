@@ -78,6 +78,17 @@
       "publish_verified": true,
       "verified_via": "youtube_videos_insert_api",
       "published_at_utc": "2026-12-20T19:14:25.348483+00:00"
+    },
+    {
+      "topic_id": "wwd_immortal_jellyfish",
+      "mode": "short",
+      "yt_title": "Meet the Tiny Jellyfish That Can Reverse Its Own Age",
+      "youtube_video_id": "1vaP0hAFbFM",
+      "youtube_url": "https://www.youtube.com/watch?v=1vaP0hAFbFM",
+      "privacy": "public",
+      "publish_verified": true,
+      "verified_via": "youtube_videos_insert_api",
+      "published_at_utc": "2026-12-20T23:18:15.948934+00:00"
     }
   ]
 }
