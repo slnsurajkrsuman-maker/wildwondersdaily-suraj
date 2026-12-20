@@ -67,6 +67,17 @@
       "publish_verified": true,
       "verified_via": "youtube_videos_insert_api",
       "published_at_utc": "2026-12-20T15:16:32.975045+00:00"
+    },
+    {
+      "topic_id": "wwd_mantis_shrimp_punch",
+      "mode": "short",
+      "yt_title": "The Tiny 4-Inch Shrimp With a Punch as Fast as a Bullet",
+      "youtube_video_id": "BMhU2XwTkYo",
+      "youtube_url": "https://www.youtube.com/watch?v=BMhU2XwTkYo",
+      "privacy": "public",
+      "publish_verified": true,
+      "verified_via": "youtube_videos_insert_api",
+      "published_at_utc": "2026-12-20T19:14:25.348483+00:00"
     }
   ]
 }
