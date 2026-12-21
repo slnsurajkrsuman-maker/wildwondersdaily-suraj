@@ -100,6 +100,17 @@
       "publish_verified": true,
       "verified_via": "youtube_videos_insert_api",
       "published_at_utc": "2026-12-21T15:20:34.096017+00:00"
+    },
+    {
+      "topic_id": "wwd_sperm_whale_230db",
+      "mode": "short",
+      "yt_title": "Why a Sperm Whale's Click Is Louder Than a Rocket Launch",
+      "youtube_video_id": "IYUl9j2qLfk",
+      "youtube_url": "https://www.youtube.com/watch?v=IYUl9j2qLfk",
+      "privacy": "public",
+      "publish_verified": true,
+      "verified_via": "youtube_videos_insert_api",
+      "published_at_utc": "2026-12-21T19:19:39.824724+00:00"
     }
   ]
 }
