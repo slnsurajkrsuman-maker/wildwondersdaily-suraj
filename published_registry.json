@@ -111,6 +111,17 @@
       "publish_verified": true,
       "verified_via": "youtube_videos_insert_api",
       "published_at_utc": "2026-12-21T19:19:39.824724+00:00"
+    },
+    {
+      "topic_id": "wwd_cheetah_tail_rudder",
+      "mode": "short",
+      "yt_title": "The Hidden Secret Behind a Cheetah's 70 MPH Sharp Turns",
+      "youtube_video_id": "AGH54HBV7Do",
+      "youtube_url": "https://www.youtube.com/watch?v=AGH54HBV7Do",
+      "privacy": "public",
+      "publish_verified": true,
+      "verified_via": "youtube_videos_insert_api",
+      "published_at_utc": "2026-12-22T15:22:53.924908+00:00"
     }
   ]
 }
