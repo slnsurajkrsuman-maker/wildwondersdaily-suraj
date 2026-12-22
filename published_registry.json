@@ -133,6 +133,17 @@
       "publish_verified": true,
       "verified_via": "youtube_videos_insert_api",
       "published_at_utc": "2026-12-22T17:47:17.648050+00:00"
+    },
+    {
+      "topic_id": "wwd_honey_badger_armor",
+      "mode": "short",
+      "yt_title": "Why Lions Usually Walk Away From a Honey Badger",
+      "youtube_video_id": "cGcgJBl_RA8",
+      "youtube_url": "https://www.youtube.com/watch?v=cGcgJBl_RA8",
+      "privacy": "public",
+      "publish_verified": true,
+      "verified_via": "youtube_videos_insert_api",
+      "published_at_utc": "2026-12-22T19:27:53.978286+00:00"
     }
   ]
 }
