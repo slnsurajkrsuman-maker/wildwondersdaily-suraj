@@ -10,6 +10,10 @@ from concurrent.futures import ThreadPoolExecutor
 
 import wildwonders_engine as E
 import script_enhancer as SE
+import sys as _sys
+if E.SHARED_DIR not in _sys.path:
+    _sys.path.insert(0, E.SHARED_DIR)
+import unique_visuals as UV
 
 
 def _render_segment(proj: str, seg: dict, total_segs: int, danger: set[str], clue: set[str], cta: set[str]) -> str:
@@ -154,6 +158,21 @@ async def run_pipeline(cfg_path: str, out_dir: str, offline: bool = False) -> tu
     os.makedirs(os.path.join(proj, "assets", "segs"), exist_ok=True)
 
     E.copy_shared_assets(proj, cfg.get("scenes_dir", "wildwonders_scenes"))
+    if not offline:
+        try:
+            _uv_map = UV.fetch_unique_images(
+                cfg,
+                [s.get("text", "") for s in cfg.get("segments", [])],
+                os.path.join(proj, "assets", "scenes"),
+                os.path.join(E.ROOT, "used_visuals.json"),
+                orient="landscape",
+                niche="wildlife",
+            )
+            for _si, _fname in _uv_map.items():
+                if 0 <= _si < len(cfg["segments"]):
+                    cfg["segments"][_si]["img"] = _fname
+        except Exception as _exc:
+            print(f"[WARN] unique_visuals (long) skipped: {type(_exc).__name__}: {_exc}")
     total, timeline, master_wav = await E.build_audio_and_timeline(proj, cfg["segments"], voice=cfg.get("voice", E.DEFAULT_VOICE), seed=int(cfg.get("seed", 1)), offline=offline)
 
     danger = {w.lower() for w in cfg.get("danger_words", [])}
