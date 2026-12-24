@@ -188,6 +188,17 @@
       "publish_verified": true,
       "verified_via": "youtube_videos_insert_api",
       "published_at_utc": "2026-12-24T17:33:24.718115+00:00"
+    },
+    {
+      "topic_id": "wwd_emperor_penguin_huddle",
+      "mode": "short",
+      "yt_title": "The Moving Wave Secret That Saves Emperor Penguins at -60\u00b0C",
+      "youtube_video_id": "wbMxQ1xpTLU",
+      "youtube_url": "https://www.youtube.com/watch?v=wbMxQ1xpTLU",
+      "privacy": "public",
+      "publish_verified": true,
+      "verified_via": "youtube_videos_insert_api",
+      "published_at_utc": "2026-12-24T19:17:14.780837+00:00"
     }
   ]
 }
