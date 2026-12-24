@@ -10,6 +10,10 @@ from concurrent.futures import ThreadPoolExecutor
 
 import wildwonders_engine as E
 import script_enhancer as SE
+import sys as _sys
+if E.SHARED_DIR not in _sys.path:
+    _sys.path.insert(0, E.SHARED_DIR)
+import unique_visuals as UV
 
 
 def _build_beats(cfg: dict) -> list[dict]:
@@ -201,6 +205,22 @@ async def run_pipeline(cfg_path: str, out_dir: str, offline: bool = False) -> tu
 
     E.copy_shared_assets(proj, cfg.get("scenes_dir", "wildwonders_scenes"))
     beats = _build_beats(cfg)
+    if not offline:
+        try:
+            _uv_map = UV.fetch_unique_images(
+                cfg,
+                [b["text"] for b in beats],
+                os.path.join(proj, "assets", "scenes"),
+                os.path.join(E.ROOT, "used_visuals.json"),
+                orient="portrait",
+                niche="wildlife",
+                skip_indices={5},
+            )
+            for _bi, _fname in _uv_map.items():
+                if 0 <= _bi < len(beats):
+                    beats[_bi]["img"] = _fname
+        except Exception as _exc:
+            print(f"[WARN] unique_visuals skipped: {type(_exc).__name__}: {_exc}")
     total, timeline, master_wav = await E.build_audio_and_timeline(proj, beats, voice=cfg.get("voice", E.DEFAULT_VOICE), seed=int(cfg.get("seed", 1)), offline=offline)
 
     logo_src = os.path.join(proj, "assets", "scenes", cfg.get("logo_img", "channel_logo.jpg"))
