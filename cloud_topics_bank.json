@@ -18,21 +18,60 @@
     "twist_main": "THEY CLIMB FOR SALT",
     "cta_kicker": "NATURE'S BRAVEST CLIMBER?",
     "cta_main": "Subscribe to @WildWondersDaily_Suraj",
-    "p1_imgs": ["wwd_mountain_ibex.jpg", "wwd_snow_leopard.jpg", "wwd_mountain_ibex.jpg"],
-    "p2_imgs": ["wwd_mountain_ibex.jpg", "wwd_mountain_ibex.jpg"],
-    "danger_words": ["deadly", "vertical", "fall"],
-    "clue_words": ["ibex", "salt", "cliffs", "hooves"],
-    "cta_words": ["comment", "subscribe", "wildwonders"],
-    "yt_tags": ["alpine ibex", "mountain goats", "wildlife", "animal facts", "wildwonders", "shorts"],
+    "p1_imgs": [
+      "wwd_mountain_ibex.jpg",
+      "wwd_snow_leopard.jpg",
+      "wwd_mountain_ibex.jpg"
+    ],
+    "p2_imgs": [
+      "wwd_mountain_ibex.jpg",
+      "wwd_mountain_ibex.jpg"
+    ],
+    "danger_words": [
+      "deadly",
+      "vertical",
+      "fall"
+    ],
+    "clue_words": [
+      "ibex",
+      "salt",
+      "cliffs",
+      "hooves"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "wildwonders"
+    ],
+    "yt_tags": [
+      "alpine ibex",
+      "mountain goats",
+      "wildlife",
+      "animal facts",
+      "wildwonders",
+      "shorts"
+    ],
     "yt_title": "Why Alpine Ibex Risk Falling Off 160-Foot Vertical Cliffs",
     "yt_description": "Alpine Ibex climb near-vertical 160-foot dam walls and cliffs with split rubbery hooves—all to lick essential salt and minerals off the stone.\n\n#wildlife #alpineibex #animals #nature #shorts",
     "beats": {
-      "hook": { "text": "Why do Alpine Ibex calmly walk across near-vertical 160-foot walls where one slip means death?" },
-      "setup": { "text": "Their split hooves act like natural climbing shoes with hard outer edges and grippy rubbery pads." },
-      "escalate": { "text": "Even with perfect balance, climbing sheer concrete dams looks completely insane." },
-      "panic": { "text": "Predators cannot follow them up there — yet the real reason they climb is even stranger." },
-      "twist": { "text": "They scale vertical stone to lick essential salt and minerals out of the rock face." },
-      "cta": { "text": "Would you dare stand where an Ibex walks? Comment below and subscribe to Wild Wonders Daily." }
+      "hook": {
+        "text": "Why do Alpine Ibex calmly walk across near-vertical 160-foot walls where one slip means death?"
+      },
+      "setup": {
+        "text": "Their split hooves act like natural climbing shoes with hard outer edges and grippy rubbery pads."
+      },
+      "escalate": {
+        "text": "Even with perfect balance, climbing sheer concrete dams looks completely insane."
+      },
+      "panic": {
+        "text": "Predators cannot follow them up there — yet the real reason they climb is even stranger."
+      },
+      "twist": {
+        "text": "They scale vertical stone to lick essential salt and minerals out of the rock face."
+      },
+      "cta": {
+        "text": "Would you dare stand where an Ibex walks? Comment below and subscribe to Wild Wonders Daily."
+      }
     }
   },
   {
@@ -54,21 +93,60 @@
     "twist_main": "SNOW LEOPARDS CHUFF & CHIRP",
     "cta_kicker": "FAVORITE BIG CAT?",
     "cta_main": "Subscribe to @WildWondersDaily_Suraj",
-    "p1_imgs": ["wwd_snow_leopard.jpg", "wwd_mountain_ibex.jpg", "wwd_snow_leopard.jpg"],
-    "p2_imgs": ["wwd_snow_leopard.jpg", "wwd_snow_leopard.jpg"],
-    "danger_words": ["silent", "freezing", "leap"],
-    "clue_words": ["snow", "leopard", "50", "roar"],
-    "cta_words": ["comment", "subscribe", "wildwonders"],
-    "yt_tags": ["snow leopard", "big cats", "wildlife facts", "nature", "wildwonders", "shorts"],
+    "p1_imgs": [
+      "wwd_snow_leopard.jpg",
+      "wwd_mountain_ibex.jpg",
+      "wwd_snow_leopard.jpg"
+    ],
+    "p2_imgs": [
+      "wwd_snow_leopard.jpg",
+      "wwd_snow_leopard.jpg"
+    ],
+    "danger_words": [
+      "silent",
+      "freezing",
+      "leap"
+    ],
+    "clue_words": [
+      "snow",
+      "leopard",
+      "50",
+      "roar"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "wildwonders"
+    ],
+    "yt_tags": [
+      "snow leopard",
+      "big cats",
+      "wildlife facts",
+      "nature",
+      "wildwonders",
+      "shorts"
+    ],
     "yt_title": "Why Snow Leopards Are Called the Ghosts of the Mountains",
     "yt_description": "With 50-foot mountain leaps, thick balance tails, and vocal cords that cannot roar, snow leopards are among Earth's most elusive predators.\n\n#snowleopard #wildlife #animals #nature #shorts",
     "beats": {
-      "hook": { "text": "People spend years in the Himalayas without ever spotting a snow leopard once." },
-      "setup": { "text": "Their smoky spotted coat vanishes into rocky snowfields like pure camouflage." },
-      "escalate": { "text": "Using a tail nearly as long as their body for balance, they can leap 50 feet across ravines." },
-      "panic": { "text": "Built for freezing thin air, their oversized paws act like natural snowshoes." },
-      "twist": { "text": "Unlike lions or tigers, snow leopards physically cannot roar — they chuff and purr instead." },
-      "cta": { "text": "Which big cat amazes you most? Comment below and follow Wild Wonders Daily." }
+      "hook": {
+        "text": "People spend years in the Himalayas without ever spotting a snow leopard once."
+      },
+      "setup": {
+        "text": "Their smoky spotted coat vanishes into rocky snowfields like pure camouflage."
+      },
+      "escalate": {
+        "text": "Using a tail nearly as long as their body for balance, they can leap 50 feet across ravines."
+      },
+      "panic": {
+        "text": "Built for freezing thin air, their oversized paws act like natural snowshoes."
+      },
+      "twist": {
+        "text": "Unlike lions or tigers, snow leopards physically cannot roar — they chuff and purr instead."
+      },
+      "cta": {
+        "text": "Which big cat amazes you most? Comment below and follow Wild Wonders Daily."
+      }
     }
   },
   {
@@ -90,21 +168,60 @@
     "twist_main": "BLACK SKIN & CLEAR FUR",
     "cta_kicker": "DID YOU KNOW THIS?",
     "cta_main": "Subscribe to @WildWondersDaily_Suraj",
-    "p1_imgs": ["wwd_arctic_polar.jpg", "wwd_ocean_deep.jpg", "wwd_arctic_polar.jpg"],
-    "p2_imgs": ["wwd_arctic_polar.jpg", "wwd_arctic_polar.jpg"],
-    "danger_words": ["freezing", "invisible", "illusion"],
-    "clue_words": ["polar", "black", "transparent", "fur"],
-    "cta_words": ["comment", "subscribe", "wildwonders"],
-    "yt_tags": ["polar bear", "arctic wildlife", "animal facts", "nature", "wildwonders", "shorts"],
+    "p1_imgs": [
+      "wwd_arctic_polar.jpg",
+      "wwd_ocean_deep.jpg",
+      "wwd_arctic_polar.jpg"
+    ],
+    "p2_imgs": [
+      "wwd_arctic_polar.jpg",
+      "wwd_arctic_polar.jpg"
+    ],
+    "danger_words": [
+      "freezing",
+      "invisible",
+      "illusion"
+    ],
+    "clue_words": [
+      "polar",
+      "black",
+      "transparent",
+      "fur"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "wildwonders"
+    ],
+    "yt_tags": [
+      "polar bear",
+      "arctic wildlife",
+      "animal facts",
+      "nature",
+      "wildwonders",
+      "shorts"
+    ],
     "yt_title": "The Shocking Truth About Polar Bear Fur and Skin",
     "yt_description": "Polar bears are not actually white—their fur is hollow and transparent, scattering light over pitch-black skin that absorbs Arctic sun warmth.\n\n#polarbear #wildlife #animals #didyouknow #shorts",
     "beats": {
-      "hook": { "text": "Polar bears look pure white on Arctic ice — yet their fur is not white at all." },
-      "setup": { "text": "Every single strand of polar bear hair is actually clear and hollow like a tiny fiber-optic tube." },
-      "escalate": { "text": "Sunlight bounces inside those hollow hairs, scattering white light back to your eyes." },
-      "panic": { "text": "To survive minus forty degree winds, they need every bit of solar warmth possible." },
-      "twist": { "text": "Beneath that clear coat, a polar bear's skin is completely jet black to soak up heat." },
-      "cta": { "text": "Did you know polar bears have black skin? Comment yes or no and subscribe to Wild Wonders Daily." }
+      "hook": {
+        "text": "Polar bears look pure white on Arctic ice — yet their fur is not white at all."
+      },
+      "setup": {
+        "text": "Every single strand of polar bear hair is actually clear and hollow like a tiny fiber-optic tube."
+      },
+      "escalate": {
+        "text": "Sunlight bounces inside those hollow hairs, scattering white light back to your eyes."
+      },
+      "panic": {
+        "text": "To survive minus forty degree winds, they need every bit of solar warmth possible."
+      },
+      "twist": {
+        "text": "Beneath that clear coat, a polar bear's skin is completely jet black to soak up heat."
+      },
+      "cta": {
+        "text": "Did you know polar bears have black skin? Comment yes or no and subscribe to Wild Wonders Daily."
+      }
     }
   },
   {
@@ -126,21 +243,60 @@
     "twist_main": "3 HEARTS & 9 BRAINS",
     "cta_kicker": "SMARTEST SEA CREATURE?",
     "cta_main": "Subscribe to @WildWondersDaily_Suraj",
-    "p1_imgs": ["wwd_ocean_deep.jpg", "wwd_arctic_polar.jpg", "wwd_ocean_deep.jpg"],
-    "p2_imgs": ["wwd_ocean_deep.jpg", "wwd_ocean_deep.jpg"],
-    "danger_words": ["stops", "alien", "strange"],
-    "clue_words": ["octopus", "hearts", "brains", "blue"],
-    "cta_words": ["comment", "subscribe", "wildwonders"],
-    "yt_tags": ["octopus", "ocean facts", "marine wildlife", "animal facts", "wildwonders", "shorts"],
+    "p1_imgs": [
+      "wwd_ocean_deep.jpg",
+      "wwd_arctic_polar.jpg",
+      "wwd_ocean_deep.jpg"
+    ],
+    "p2_imgs": [
+      "wwd_ocean_deep.jpg",
+      "wwd_ocean_deep.jpg"
+    ],
+    "danger_words": [
+      "stops",
+      "alien",
+      "strange"
+    ],
+    "clue_words": [
+      "octopus",
+      "hearts",
+      "brains",
+      "blue"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "wildwonders"
+    ],
+    "yt_tags": [
+      "octopus",
+      "ocean facts",
+      "marine wildlife",
+      "animal facts",
+      "wildwonders",
+      "shorts"
+    ],
     "yt_title": "Why an Octopus Has 3 Hearts, 9 Brains, and Blue Blood",
     "yt_description": "Octopuses use copper-based blue blood, three hearts, and mini-brains inside each arm—and one heart actually stops beating while they swim.\n\n#octopus #ocean #wildlife #animalfacts #shorts",
     "beats": {
-      "hook": { "text": "If aliens lived in Earth's oceans, they would look just like the common octopus." },
-      "setup": { "text": "An octopus pumps copper-rich blue blood using three separate hearts." },
-      "escalate": { "text": "Two-thirds of its neurons sit inside its eight arms, giving each arm its own mini-brain." },
-      "panic": { "text": "Stranger still, its main systemic heart literally stops beating whenever it swims." },
-      "twist": { "text": "That is why octopuses prefer crawling along the seabed — swimming exhausts them fast." },
-      "cta": { "text": "Which ocean animal fascinates you most? Comment below and follow Wild Wonders Daily." }
+      "hook": {
+        "text": "If aliens lived in Earth's oceans, they would look just like the common octopus."
+      },
+      "setup": {
+        "text": "An octopus pumps copper-rich blue blood using three separate hearts."
+      },
+      "escalate": {
+        "text": "Two-thirds of its neurons sit inside its eight arms, giving each arm its own mini-brain."
+      },
+      "panic": {
+        "text": "Stranger still, its main systemic heart literally stops beating whenever it swims."
+      },
+      "twist": {
+        "text": "That is why octopuses prefer crawling along the seabed — swimming exhausts them fast."
+      },
+      "cta": {
+        "text": "Which ocean animal fascinates you most? Comment below and follow Wild Wonders Daily."
+      }
     }
   },
   {
@@ -162,21 +318,60 @@
     "twist_main": "NOSTRIL BAFFLES AT 240 MPH",
     "cta_kicker": "NATURE'S FIGHTER JET",
     "cta_main": "Subscribe to @WildWondersDaily_Suraj",
-    "p1_imgs": ["wwd_mountain_ibex.jpg", "wwd_snow_leopard.jpg", "wwd_mountain_ibex.jpg"],
-    "p2_imgs": ["wwd_snow_leopard.jpg", "wwd_mountain_ibex.jpg"],
-    "danger_words": ["burst", "deadly", "speed"],
-    "clue_words": ["falcon", "240", "cheetah", "dive"],
-    "cta_words": ["comment", "subscribe", "wildwonders"],
-    "yt_tags": ["peregrine falcon", "fastest animal", "wildlife", "nature facts", "wildwonders", "shorts"],
+    "p1_imgs": [
+      "wwd_mountain_ibex.jpg",
+      "wwd_snow_leopard.jpg",
+      "wwd_mountain_ibex.jpg"
+    ],
+    "p2_imgs": [
+      "wwd_snow_leopard.jpg",
+      "wwd_mountain_ibex.jpg"
+    ],
+    "danger_words": [
+      "burst",
+      "deadly",
+      "speed"
+    ],
+    "clue_words": [
+      "falcon",
+      "240",
+      "cheetah",
+      "dive"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "wildwonders"
+    ],
+    "yt_tags": [
+      "peregrine falcon",
+      "fastest animal",
+      "wildlife",
+      "nature facts",
+      "wildwonders",
+      "shorts"
+    ],
     "yt_title": "How the Peregrine Falcon Survives a 240 MPH Dive",
     "yt_description": "Faster than any cheetah, the peregrine falcon dives at over 240 mph using specialized nostril cones inspired by jet engines.\n\n#peregrinefalcon #fastestanimal #wildlife #nature #shorts",
     "beats": {
-      "hook": { "text": "The fastest animal on Earth is not the cheetah — it dives from the sky at 240 miles per hour." },
-      "setup": { "text": "At that speed, ordinary bird lungs would rupture from the violent rush of air." },
-      "escalate": { "text": "The peregrine falcon folds its wings into a teardrop missile shape mid-air." },
-      "panic": { "text": "Special third eyelids sweep across its eyes to keep them clear without blinding it." },
-      "twist": { "text": "Tiny bony cones inside its nostrils slow airflow — the exact principle used in supersonic jets." },
-      "cta": { "text": "Nature or human engineering — which inspires you more? Comment below and follow Wild Wonders Daily." }
+      "hook": {
+        "text": "The fastest animal on Earth is not the cheetah — it dives from the sky at 240 miles per hour."
+      },
+      "setup": {
+        "text": "At that speed, ordinary bird lungs would rupture from the violent rush of air."
+      },
+      "escalate": {
+        "text": "The peregrine falcon folds its wings into a teardrop missile shape mid-air."
+      },
+      "panic": {
+        "text": "Special third eyelids sweep across its eyes to keep them clear without blinding it."
+      },
+      "twist": {
+        "text": "Tiny bony cones inside its nostrils slow airflow — the exact principle used in supersonic jets."
+      },
+      "cta": {
+        "text": "Nature or human engineering — which inspires you more? Comment below and follow Wild Wonders Daily."
+      }
     }
   },
   {
@@ -198,21 +393,60 @@
     "twist_main": "MANTIS SHRIMP: 16 COLOR CONES",
     "cta_kicker": "SMALLEST HEAVYWEIGHT?",
     "cta_main": "Subscribe to @WildWondersDaily_Suraj",
-    "p1_imgs": ["wwd_ocean_deep.jpg", "wwd_arctic_polar.jpg", "wwd_ocean_deep.jpg"],
-    "p2_imgs": ["wwd_ocean_deep.jpg", "wwd_ocean_deep.jpg"],
-    "danger_words": ["shatter", "boils", "shockwave"],
-    "clue_words": ["mantis", "shrimp", "punch", "16"],
-    "cta_words": ["comment", "subscribe", "wildwonders"],
-    "yt_tags": ["mantis shrimp", "ocean wildlife", "animal facts", "nature", "wildwonders", "shorts"],
+    "p1_imgs": [
+      "wwd_ocean_deep.jpg",
+      "wwd_arctic_polar.jpg",
+      "wwd_ocean_deep.jpg"
+    ],
+    "p2_imgs": [
+      "wwd_ocean_deep.jpg",
+      "wwd_ocean_deep.jpg"
+    ],
+    "danger_words": [
+      "shatter",
+      "boils",
+      "shockwave"
+    ],
+    "clue_words": [
+      "mantis",
+      "shrimp",
+      "punch",
+      "16"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "wildwonders"
+    ],
+    "yt_tags": [
+      "mantis shrimp",
+      "ocean wildlife",
+      "animal facts",
+      "nature",
+      "wildwonders",
+      "shorts"
+    ],
     "yt_title": "The Tiny 4-Inch Shrimp With a Punch as Fast as a Bullet",
     "yt_description": "A peacock mantis shrimp strikes so fast it creates collapsing cavitation bubbles that flash with light and briefly boil surrounding water.\n\n#mantisshrimp #ocean #wildlife #animals #shorts",
     "beats": {
-      "hook": { "text": "A four-inch sea creature packs a punch that accelerates faster than a 22-caliber bullet." },
-      "setup": { "text": "The peacock mantis shrimp stores spring-loaded energy inside its club-like arms." },
-      "escalate": { "text": "When released, its strike moves so fast it leaves tiny cavitation bubbles behind." },
-      "panic": { "text": "Those collapsing bubbles unleash a second shockwave, light flash, and extreme heat." },
-      "twist": { "text": "Plus it sees with 16 color receptors compared to just 3 in human eyes." },
-      "cta": { "text": "Would you keep a mantis shrimp in a glass tank? Comment below and follow Wild Wonders Daily." }
+      "hook": {
+        "text": "A four-inch sea creature packs a punch that accelerates faster than a 22-caliber bullet."
+      },
+      "setup": {
+        "text": "The peacock mantis shrimp stores spring-loaded energy inside its club-like arms."
+      },
+      "escalate": {
+        "text": "When released, its strike moves so fast it leaves tiny cavitation bubbles behind."
+      },
+      "panic": {
+        "text": "Those collapsing bubbles unleash a second shockwave, light flash, and extreme heat."
+      },
+      "twist": {
+        "text": "Plus it sees with 16 color receptors compared to just 3 in human eyes."
+      },
+      "cta": {
+        "text": "Would you keep a mantis shrimp in a glass tank? Comment below and follow Wild Wonders Daily."
+      }
     }
   },
   {
@@ -234,21 +468,60 @@
     "twist_main": "TURNS BACK INTO A POLYP",
     "cta_kicker": "REAL LIFE BENJAMIN BUTTON?",
     "cta_main": "Subscribe to @WildWondersDaily_Suraj",
-    "p1_imgs": ["wwd_ocean_deep.jpg", "wwd_ocean_deep.jpg", "wwd_arctic_polar.jpg"],
-    "p2_imgs": ["wwd_ocean_deep.jpg", "wwd_ocean_deep.jpg"],
-    "danger_words": ["injury", "starvation", "predator"],
-    "clue_words": ["jellyfish", "immortal", "polyp", "reset"],
-    "cta_words": ["comment", "subscribe", "wildwonders"],
-    "yt_tags": ["immortal jellyfish", "ocean mysteries", "wildlife", "science facts", "wildwonders", "shorts"],
+    "p1_imgs": [
+      "wwd_ocean_deep.jpg",
+      "wwd_ocean_deep.jpg",
+      "wwd_arctic_polar.jpg"
+    ],
+    "p2_imgs": [
+      "wwd_ocean_deep.jpg",
+      "wwd_ocean_deep.jpg"
+    ],
+    "danger_words": [
+      "injury",
+      "starvation",
+      "predator"
+    ],
+    "clue_words": [
+      "jellyfish",
+      "immortal",
+      "polyp",
+      "reset"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "wildwonders"
+    ],
+    "yt_tags": [
+      "immortal jellyfish",
+      "ocean mysteries",
+      "wildlife",
+      "science facts",
+      "wildwonders",
+      "shorts"
+    ],
     "yt_title": "Meet the Tiny Jellyfish That Can Reverse Its Own Age",
     "yt_description": "When injured or stressed, Turritopsis dohrnii—the immortal jellyfish—transforms its adult cells back into an infant polyp state.\n\n#immortaljellyfish #ocean #wildlife #nature #shorts",
     "beats": {
-      "hook": { "text": "Scientists found an ocean animal smaller than your pinky nail that can rewind its own age." },
-      "setup": { "text": "Known as the immortal jellyfish, it floats quietly through warm seas." },
-      "escalate": { "text": "Most creatures grow old and die — yet this jellyfish refuses to follow one-way aging." },
-      "panic": { "text": "Whenever injured, sick, or starving, it triggers an astonishing cellular reset." },
-      "twist": { "text": "It absorbs its tentacles, sinks to the seafloor, and restarts life as an infant polyp." },
-      "cta": { "text": "Could studying this jellyfish unlock human medicine? Comment below and subscribe to Wild Wonders Daily." }
+      "hook": {
+        "text": "Scientists found an ocean animal smaller than your pinky nail that can rewind its own age."
+      },
+      "setup": {
+        "text": "Known as the immortal jellyfish, it floats quietly through warm seas."
+      },
+      "escalate": {
+        "text": "Most creatures grow old and die — yet this jellyfish refuses to follow one-way aging."
+      },
+      "panic": {
+        "text": "Whenever injured, sick, or starving, it triggers an astonishing cellular reset."
+      },
+      "twist": {
+        "text": "It absorbs its tentacles, sinks to the seafloor, and restarts life as an infant polyp."
+      },
+      "cta": {
+        "text": "Could studying this jellyfish unlock human medicine? Comment below and subscribe to Wild Wonders Daily."
+      }
     }
   },
   {
@@ -270,21 +543,60 @@
     "twist_main": "TARDIGRADE TUN STATE",
     "cta_kicker": "SURVIVED 5 MASS EXTINCTIONS",
     "cta_main": "Subscribe to @WildWondersDaily_Suraj",
-    "p1_imgs": ["wwd_arctic_polar.jpg", "wwd_ocean_deep.jpg", "wwd_mountain_ibex.jpg"],
-    "p2_imgs": ["wwd_arctic_polar.jpg", "wwd_arctic_polar.jpg"],
-    "danger_words": ["boiling", "radiation", "vacuum"],
-    "clue_words": ["tardigrade", "space", "water", "tun"],
-    "cta_words": ["comment", "subscribe", "wildwonders"],
-    "yt_tags": ["tardigrade", "water bear", "animal facts", "nature", "wildwonders", "shorts"],
+    "p1_imgs": [
+      "wwd_arctic_polar.jpg",
+      "wwd_ocean_deep.jpg",
+      "wwd_mountain_ibex.jpg"
+    ],
+    "p2_imgs": [
+      "wwd_arctic_polar.jpg",
+      "wwd_arctic_polar.jpg"
+    ],
+    "danger_words": [
+      "boiling",
+      "radiation",
+      "vacuum"
+    ],
+    "clue_words": [
+      "tardigrade",
+      "space",
+      "water",
+      "tun"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "wildwonders"
+    ],
+    "yt_tags": [
+      "tardigrade",
+      "water bear",
+      "animal facts",
+      "nature",
+      "wildwonders",
+      "shorts"
+    ],
     "yt_title": "The Microscopic Animal That Survived the Vacuum of Outer Space",
     "yt_description": "Tardigrades survive extreme heat, sub-zero freezes, crushing ocean trenches, and even outer space by entering a glass-like dormant tun state.\n\n#tardigrade #wildlife #science #nature #shorts",
     "beats": {
-      "hook": { "text": "The toughest animal on Earth is half a millimeter long and survived open outer space." },
-      "setup": { "text": "Nicknamed water bears, tardigrades live peacefully on wet moss right outside your door." },
-      "escalate": { "text": "They endure boiling water, minus 200 degree freezes, and pressure six times deeper than ocean trenches." },
-      "panic": { "text": "When conditions turn deadly, they squeeze out 97 percent of their body water." },
-      "twist": { "text": "They curl into a glass-like dormant tun state and wake up decades later when water returns." },
-      "cta": { "text": "What other extreme survivor amazes you? Comment below and follow Wild Wonders Daily." }
+      "hook": {
+        "text": "The toughest animal on Earth is half a millimeter long and survived open outer space."
+      },
+      "setup": {
+        "text": "Nicknamed water bears, tardigrades live peacefully on wet moss right outside your door."
+      },
+      "escalate": {
+        "text": "They endure boiling water, minus 200 degree freezes, and pressure six times deeper than ocean trenches."
+      },
+      "panic": {
+        "text": "When conditions turn deadly, they squeeze out 97 percent of their body water."
+      },
+      "twist": {
+        "text": "They curl into a glass-like dormant tun state and wake up decades later when water returns."
+      },
+      "cta": {
+        "text": "What other extreme survivor amazes you? Comment below and follow Wild Wonders Daily."
+      }
     }
   },
   {
@@ -306,21 +618,60 @@
     "twist_main": "SPERM WHALE CLICKS",
     "cta_kicker": "MYSTERIES OF THE DEEP",
     "cta_main": "Subscribe to @WildWondersDaily_Suraj",
-    "p1_imgs": ["wwd_ocean_deep.jpg", "wwd_ocean_deep.jpg", "wwd_arctic_polar.jpg"],
-    "p2_imgs": ["wwd_ocean_deep.jpg", "wwd_ocean_deep.jpg"],
-    "danger_words": ["lethal", "shatter", "crush"],
-    "clue_words": ["whale", "230", "sonar", "clicks"],
-    "cta_words": ["comment", "subscribe", "wildwonders"],
-    "yt_tags": ["sperm whale", "ocean facts", "loudest animal", "wildlife", "wildwonders", "shorts"],
+    "p1_imgs": [
+      "wwd_ocean_deep.jpg",
+      "wwd_ocean_deep.jpg",
+      "wwd_arctic_polar.jpg"
+    ],
+    "p2_imgs": [
+      "wwd_ocean_deep.jpg",
+      "wwd_ocean_deep.jpg"
+    ],
+    "danger_words": [
+      "lethal",
+      "shatter",
+      "crush"
+    ],
+    "clue_words": [
+      "whale",
+      "230",
+      "sonar",
+      "clicks"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "wildwonders"
+    ],
+    "yt_tags": [
+      "sperm whale",
+      "ocean facts",
+      "loudest animal",
+      "wildlife",
+      "wildwonders",
+      "shorts"
+    ],
     "yt_title": "Why a Sperm Whale's Click Is Louder Than a Rocket Launch",
     "yt_description": "At up to 230 decibels underwater, sperm whale echolocation clicks are the loudest biological sounds on Earth—helping them hunt in pitch-black ocean depths.\n\n#whale #ocean #wildlife #animals #shorts",
     "beats": {
-      "hook": { "text": "The loudest biological sound on Earth does not happen on land — it echoes miles underwater." },
-      "setup": { "text": "Sperm whales dive over three thousand feet into pitch-black abyssal waters hunting giant squid." },
-      "escalate": { "text": "To see in complete darkness, they fire rapid sonar clicks reaching 230 decibels." },
-      "panic": { "text": "At close range, those acoustic pressure waves can stun prey before the whale even arrives." },
-      "twist": { "text": "Each pod even shares regional click dialects passed down like ocean languages." },
-      "cta": { "text": "Would you ever dive deep into the open ocean? Comment below and follow Wild Wonders Daily." }
+      "hook": {
+        "text": "The loudest biological sound on Earth does not happen on land — it echoes miles underwater."
+      },
+      "setup": {
+        "text": "Sperm whales dive over three thousand feet into pitch-black abyssal waters hunting giant squid."
+      },
+      "escalate": {
+        "text": "To see in complete darkness, they fire rapid sonar clicks reaching 230 decibels."
+      },
+      "panic": {
+        "text": "At close range, those acoustic pressure waves can stun prey before the whale even arrives."
+      },
+      "twist": {
+        "text": "Each pod even shares regional click dialects passed down like ocean languages."
+      },
+      "cta": {
+        "text": "Would you ever dive deep into the open ocean? Comment below and follow Wild Wonders Daily."
+      }
     }
   },
   {
@@ -342,21 +693,60 @@
     "twist_main": "THE TAIL ACTS LIKE A RUDDER",
     "cta_kicker": "SPEED KING OF LAND",
     "cta_main": "Subscribe to @WildWondersDaily_Suraj",
-    "p1_imgs": ["wwd_snow_leopard.jpg", "wwd_mountain_ibex.jpg", "wwd_snow_leopard.jpg"],
-    "p2_imgs": ["wwd_snow_leopard.jpg", "wwd_mountain_ibex.jpg"],
-    "danger_words": ["exhaustion", "overheat", "miss"],
-    "clue_words": ["cheetah", "tail", "60", "spine"],
-    "cta_words": ["comment", "subscribe", "wildwonders"],
-    "yt_tags": ["cheetah", "fastest land animal", "wildlife", "animal facts", "wildwonders", "shorts"],
+    "p1_imgs": [
+      "wwd_snow_leopard.jpg",
+      "wwd_mountain_ibex.jpg",
+      "wwd_snow_leopard.jpg"
+    ],
+    "p2_imgs": [
+      "wwd_snow_leopard.jpg",
+      "wwd_mountain_ibex.jpg"
+    ],
+    "danger_words": [
+      "exhaustion",
+      "overheat",
+      "miss"
+    ],
+    "clue_words": [
+      "cheetah",
+      "tail",
+      "60",
+      "spine"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "wildwonders"
+    ],
+    "yt_tags": [
+      "cheetah",
+      "fastest land animal",
+      "wildlife",
+      "animal facts",
+      "wildwonders",
+      "shorts"
+    ],
     "yt_title": "The Hidden Secret Behind a Cheetah's 70 MPH Sharp Turns",
     "yt_description": "A cheetah hits 60 mph in three seconds—yet its heavy muscular tail acts as a counterbalance rudder to prevent spinning out during high-speed chases.\n\n#cheetah #wildlife #animals #nature #shorts",
     "beats": {
-      "hook": { "text": "A cheetah accelerates from zero to 60 miles per hour faster than most sports cars." },
-      "setup": { "text": "Half of every sprint is actually spent airborne thanks to a flexible spring-loaded spine." },
-      "escalate": { "text": "Unlike other cats, its claws stay partially out like running track cleats for grip." },
-      "panic": { "text": "Yet straight-line speed fails the moment prey zigzags sharply left or right." },
-      "twist": { "text": "Its long muscular tail whips through the air like a boat rudder to keep it balanced mid-turn." },
-      "cta": { "text": "Which land predator is your favorite? Comment below and subscribe to Wild Wonders Daily." }
+      "hook": {
+        "text": "A cheetah accelerates from zero to 60 miles per hour faster than most sports cars."
+      },
+      "setup": {
+        "text": "Half of every sprint is actually spent airborne thanks to a flexible spring-loaded spine."
+      },
+      "escalate": {
+        "text": "Unlike other cats, its claws stay partially out like running track cleats for grip."
+      },
+      "panic": {
+        "text": "Yet straight-line speed fails the moment prey zigzags sharply left or right."
+      },
+      "twist": {
+        "text": "Its long muscular tail whips through the air like a boat rudder to keep it balanced mid-turn."
+      },
+      "cta": {
+        "text": "Which land predator is your favorite? Comment below and subscribe to Wild Wonders Daily."
+      }
     }
   },
   {
@@ -378,21 +768,60 @@
     "twist_main": "CAN TWIST INSIDE ITS OWN SKIN",
     "cta_kicker": "TOUGHEST UNDERDOG?",
     "cta_main": "Subscribe to @WildWondersDaily_Suraj",
-    "p1_imgs": ["wwd_mountain_ibex.jpg", "wwd_snow_leopard.jpg", "wwd_mountain_ibex.jpg"],
-    "p2_imgs": ["wwd_snow_leopard.jpg", "wwd_mountain_ibex.jpg"],
-    "danger_words": ["venom", "lions", "bites"],
-    "clue_words": ["badger", "skin", "cobra", "armor"],
-    "cta_words": ["comment", "subscribe", "wildwonders"],
-    "yt_tags": ["honey badger", "wildlife", "animal facts", "nature", "wildwonders", "shorts"],
+    "p1_imgs": [
+      "wwd_mountain_ibex.jpg",
+      "wwd_snow_leopard.jpg",
+      "wwd_mountain_ibex.jpg"
+    ],
+    "p2_imgs": [
+      "wwd_snow_leopard.jpg",
+      "wwd_mountain_ibex.jpg"
+    ],
+    "danger_words": [
+      "venom",
+      "lions",
+      "bites"
+    ],
+    "clue_words": [
+      "badger",
+      "skin",
+      "cobra",
+      "armor"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "wildwonders"
+    ],
+    "yt_tags": [
+      "honey badger",
+      "wildlife",
+      "animal facts",
+      "nature",
+      "wildwonders",
+      "shorts"
+    ],
     "yt_title": "Why Lions Usually Walk Away From a Honey Badger",
     "yt_description": "Thick loose skin that lets it twist around to bite attackers, plus natural resistance to snake venom, makes the honey badger one of nature's toughest survivors.\n\n#honeybadger #wildlife #animals #nature #shorts",
     "beats": {
-      "hook": { "text": "Why do lions and leopards often back down from an animal smaller than a medium dog?" },
-      "setup": { "text": "The honey badger has thick, extraordinarily loose skin around its neck and shoulders." },
-      "escalate": { "text": "Even if a predator grabs it, the badger can literally twist inside its own skin to fight back." },
-      "panic": { "text": "Even venomous cobra bites rarely finish it — it may pass out briefly, then wake up." },
-      "twist": { "text": "Smart predators decide the painful fight simply is not worth the meal." },
-      "cta": { "text": "Is the honey badger nature's ultimate underdog? Comment below and follow Wild Wonders Daily." }
+      "hook": {
+        "text": "Why do lions and leopards often back down from an animal smaller than a medium dog?"
+      },
+      "setup": {
+        "text": "The honey badger has thick, extraordinarily loose skin around its neck and shoulders."
+      },
+      "escalate": {
+        "text": "Even if a predator grabs it, the badger can literally twist inside its own skin to fight back."
+      },
+      "panic": {
+        "text": "Even venomous cobra bites rarely finish it — it may pass out briefly, then wake up."
+      },
+      "twist": {
+        "text": "Smart predators decide the painful fight simply is not worth the meal."
+      },
+      "cta": {
+        "text": "Is the honey badger nature's ultimate underdog? Comment below and follow Wild Wonders Daily."
+      }
     }
   },
   {
@@ -414,21 +843,1320 @@
     "twist_main": "TONGUE WRAPS AROUND ITS SKULL",
     "cta_kicker": "WILDEST ANATOMY FACT?",
     "cta_main": "Subscribe to @WildWondersDaily_Suraj",
-    "p1_imgs": ["wwd_mountain_ibex.jpg", "wwd_arctic_polar.jpg", "wwd_snow_leopard.jpg"],
-    "p2_imgs": ["wwd_mountain_ibex.jpg", "wwd_mountain_ibex.jpg"],
-    "danger_words": ["concussion", "impact", "faint"],
-    "clue_words": ["woodpecker", "tongue", "skull", "1200"],
-    "cta_words": ["comment", "subscribe", "wildwonders"],
-    "yt_tags": ["woodpecker", "animal anatomy", "wildlife facts", "nature", "wildwonders", "shorts"],
+    "p1_imgs": [
+      "wwd_mountain_ibex.jpg",
+      "wwd_arctic_polar.jpg",
+      "wwd_snow_leopard.jpg"
+    ],
+    "p2_imgs": [
+      "wwd_mountain_ibex.jpg",
+      "wwd_mountain_ibex.jpg"
+    ],
+    "danger_words": [
+      "concussion",
+      "impact",
+      "faint"
+    ],
+    "clue_words": [
+      "woodpecker",
+      "tongue",
+      "skull",
+      "1200"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "wildwonders"
+    ],
+    "yt_tags": [
+      "woodpecker",
+      "animal anatomy",
+      "wildlife facts",
+      "nature",
+      "wildwonders",
+      "shorts"
+    ],
     "yt_title": "Why a Woodpecker's Brain Never Gets a Concussion",
     "yt_description": "Woodpeckers strike trees up to 20 times a second at over 1,200 Gs—protected by a tiny, lightweight brain and a tongue that wraps around the skull.\n\n#woodpecker #wildlife #animalfacts #nature #shorts",
     "beats": {
-      "hook": { "text": "A woodpecker slams its beak into solid wood twenty times per second without getting a headache." },
-      "setup": { "text": "Each hit creates over 1,200 Gs of deceleration — twelve times what knocks out humans." },
-      "escalate": { "text": "How does its brain survive thousands of high-speed impacts every single day?" },
-      "panic": { "text": "First, its brain is tiny and packed tightly so it cannot slosh around inside the skull." },
-      "twist": { "text": "Second, its extraordinarily long tongue wraps completely around the back of its skull like a seatbelt." },
-      "cta": { "text": "What is the wildest animal anatomy fact you know? Comment below and follow Wild Wonders Daily." }
+      "hook": {
+        "text": "A woodpecker slams its beak into solid wood twenty times per second without getting a headache."
+      },
+      "setup": {
+        "text": "Each hit creates over 1,200 Gs of deceleration — twelve times what knocks out humans."
+      },
+      "escalate": {
+        "text": "How does its brain survive thousands of high-speed impacts every single day?"
+      },
+      "panic": {
+        "text": "First, its brain is tiny and packed tightly so it cannot slosh around inside the skull."
+      },
+      "twist": {
+        "text": "Second, its extraordinarily long tongue wraps completely around the back of its skull like a seatbelt."
+      },
+      "cta": {
+        "text": "What is the wildest animal anatomy fact you know? Comment below and follow Wild Wonders Daily."
+      }
+    }
+  },
+  {
+    "id": "wwd_electric_eel_860v",
+    "lang": "en",
+    "theme": "wildlife",
+    "scenes_dir": "wildwonders_scenes",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "host_badge": "SURAJ • WILD WONDERS DAILY",
+    "logo_img": "channel_logo.jpg",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "15",
+    "seed": 601,
+    "hook_pill": "860 VOLTS UNDERWATER",
+    "setup_pill": "LIVING BATTERY CELLS",
+    "escalate_pill": "2-MILLISECOND STRIKE",
+    "panic_pill": "WHY NO SELF-SHOCK?",
+    "twist_kicker": "BUILT-IN INSULATION",
+    "twist_main": "THICK FAT SHIELDS ITS ORGANS",
+    "cta_kicker": "WHICH ANIMAL SHOCKS YOU?",
+    "cta_main": "Subscribe to @WildWondersDaily_Suraj",
+    "p1_imgs": [
+      "wwd_mountain_ibex.jpg",
+      "wwd_snow_leopard.jpg",
+      "wwd_ocean_deep.jpg"
+    ],
+    "p2_imgs": [
+      "wwd_arctic_polar.jpg",
+      "wwd_ocean_deep.jpg"
+    ],
+    "visual_queries": [
+      "electric eel",
+      "Electrophorus voltai",
+      "Amazon river",
+      "Amazon rainforest",
+      "freshwater fish",
+      "host"
+    ],
+    "danger_words": [
+      "shock",
+      "volts",
+      "stun"
+    ],
+    "clue_words": [
+      "eel",
+      "battery",
+      "fat",
+      "insulation"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "wildwonders",
+      "follow"
+    ],
+    "yt_tags": [
+      "electric eel",
+      "wildlife facts",
+      "amazon river",
+      "animal science",
+      "wildwonders",
+      "shorts"
+    ],
+    "yt_title": "How an Electric Eel Fires 860 Volts Without Shocking Itself",
+    "yt_description": "Most people assume electric eels just get lucky in water—here is the biological battery and natural insulation that lets them discharge 860 volts safely.\n\n#electriceel #wildlife #animals #nature #shorts",
+    "beats": {
+      "hook": {
+        "text": "Ever wondered why an electric eel can fire eight hundred sixty volts and never shock itself?"
+      },
+      "setup": {
+        "text": "Most people think it is just immunity, yet almost eighty percent of its body is a stacked biological battery."
+      },
+      "escalate": {
+        "text": "Thousands of cells discharge together in two milliseconds, sending enough voltage through water to stun a horse."
+      },
+      "panic": {
+        "text": "In muddy darkness, it even sends weaker pulses like underwater radar to map every moving fish."
+      },
+      "twist": {
+        "text": "The secret is thick insulating fat around its vital organs, plus electricity exits cleanly away from its heart."
+      },
+      "cta": {
+        "text": "Which river predator surprises you most? Comment below and subscribe to Wild Wonders Daily."
+      }
+    }
+  },
+  {
+    "id": "wwd_axolotl_regrow_brain",
+    "lang": "en",
+    "theme": "wildlife",
+    "scenes_dir": "wildwonders_scenes",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "host_badge": "SURAJ • WILD WONDERS DAILY",
+    "logo_img": "channel_logo.jpg",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "15",
+    "seed": 602,
+    "hook_pill": "IT REGROWS ITS BRAIN",
+    "setup_pill": "NO SCAR TISSUE EVER",
+    "escalate_pill": "PERFECT LIMB REBUILD",
+    "panic_pill": "HUMANS VS AXOLOTL",
+    "twist_kicker": "THE FOREVER YOUTH TRICK",
+    "twist_main": "NEOTENY KEEPS STEM CELLS ON",
+    "cta_kicker": "WOULD YOU WANT THIS POWER?",
+    "cta_main": "Subscribe to @WildWondersDaily_Suraj",
+    "p1_imgs": [
+      "wwd_mountain_ibex.jpg",
+      "wwd_snow_leopard.jpg",
+      "wwd_ocean_deep.jpg"
+    ],
+    "p2_imgs": [
+      "wwd_arctic_polar.jpg",
+      "wwd_ocean_deep.jpg"
+    ],
+    "visual_queries": [
+      "axolotl",
+      "Mexican salamander",
+      "Lake Xochimilco",
+      "amphibian",
+      "salamander",
+      "host"
+    ],
+    "danger_words": [
+      "scar",
+      "damaged",
+      "lost"
+    ],
+    "clue_words": [
+      "axolotl",
+      "brain",
+      "cells",
+      "regrow"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "wildwonders",
+      "follow"
+    ],
+    "yt_tags": [
+      "axolotl",
+      "regeneration",
+      "wildlife facts",
+      "science",
+      "wildwonders",
+      "shorts"
+    ],
+    "yt_title": "Why the Axolotl Can Regrow Its Own Heart, Limbs, and Brain",
+    "yt_description": "Humans struggle to heal a deep scar—yet Mexico's axolotl rebuilds entire legs, spinal cords, and even parts of its brain without scarring.\n\n#axolotl #wildlife #biology #nature #shorts",
+    "beats": {
+      "hook": {
+        "text": "Why do humans keep permanent scars while an axolotl can literally regrow parts of its own brain?"
+      },
+      "setup": {
+        "text": "If you have ever wondered how fast nature heals, this tiny amphibian breaks every rule in medicine."
+      },
+      "escalate": {
+        "text": "Lose a leg, part of its heart, or even a damaged spinal cord, and it rebuilds the exact copy."
+      },
+      "panic": {
+        "text": "Most animals lock damaged tissue behind thick scars, stopping any future regrowth permanently."
+      },
+      "twist": {
+        "text": "Axolotls stay in a youthful larval state for life, keeping master repair cells switched on nonstop."
+      },
+      "cta": {
+        "text": "If scientists unlocked this for humans, would you use it? Comment below and subscribe to Wild Wonders Daily."
+      }
+    }
+  },
+  {
+    "id": "wwd_emperor_penguin_huddle",
+    "lang": "en",
+    "theme": "wildlife",
+    "scenes_dir": "wildwonders_scenes",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "host_badge": "SURAJ • WILD WONDERS DAILY",
+    "logo_img": "channel_logo.jpg",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "15",
+    "seed": 603,
+    "hook_pill": "MINUS 60°C BLIZZARD",
+    "setup_pill": "OUTSIDE FREEZES FAST",
+    "escalate_pill": "COORDINATED ROTATION",
+    "panic_pill": "HOW EVERYONE SURVIVES",
+    "twist_kicker": "PHYSICS OF WARMTH",
+    "twist_main": "A SLOW MOVING WAVE",
+    "cta_kicker": "COULD YOU SURVIVE 1 HOUR?",
+    "cta_main": "Subscribe to @WildWondersDaily_Suraj",
+    "p1_imgs": [
+      "wwd_mountain_ibex.jpg",
+      "wwd_snow_leopard.jpg",
+      "wwd_ocean_deep.jpg"
+    ],
+    "p2_imgs": [
+      "wwd_arctic_polar.jpg",
+      "wwd_ocean_deep.jpg"
+    ],
+    "visual_queries": [
+      "emperor penguin",
+      "penguin huddle",
+      "Antarctica",
+      "sea ice",
+      "penguin chick",
+      "host"
+    ],
+    "danger_words": [
+      "freezing",
+      "blizzard",
+      "death"
+    ],
+    "clue_words": [
+      "penguin",
+      "huddle",
+      "wave",
+      "warmth"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "wildwonders",
+      "follow"
+    ],
+    "yt_tags": [
+      "emperor penguin",
+      "antarctica",
+      "wildlife",
+      "animal survival",
+      "wildwonders",
+      "shorts"
+    ],
+    "yt_title": "The Moving Wave Secret That Saves Emperor Penguins at -60°C",
+    "yt_description": "Standing still in Antarctic blizzards would freeze an emperor penguin solid—their rotating Mexican-wave huddle keeps the center warm enough to survive.\n\n#penguin #antarctica #wildlife #nature #shorts",
+    "beats": {
+      "hook": {
+        "text": "How do emperor penguins survive minus sixty degree blizzards for months without a single shelter?"
+      },
+      "setup": {
+        "text": "Everyone assumes the penguins on the outside simply freeze to death so the center stays warm."
+      },
+      "escalate": {
+        "text": "In reality, winds hit over one hundred miles an hour, strong enough to kill any bird left alone."
+      },
+      "panic": {
+        "text": "So thousands press tightly together, creating a core temperature that can climb past thirty degrees Celsius."
+      },
+      "twist": {
+        "text": "Every minute, the whole huddle ripples in a slow wave, rotating outer birds safely inside in strict turns."
+      },
+      "cta": {
+        "text": "Is that the smartest teamwork in nature? Comment your favorite team animal and subscribe to Wild Wonders Daily."
+      }
+    }
+  },
+  {
+    "id": "wwd_lyrebird_chainsaw_mimic",
+    "lang": "en",
+    "theme": "wildlife",
+    "scenes_dir": "wildwonders_scenes",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "host_badge": "SURAJ • WILD WONDERS DAILY",
+    "logo_img": "channel_logo.jpg",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "15",
+    "seed": 604,
+    "hook_pill": "THAT'S NOT A CAMERA",
+    "setup_pill": "PERFECT SOUND COPY",
+    "escalate_pill": "TWENTY BIRDS IN ONE",
+    "panic_pill": "HOW IT FOOLS HUMANS",
+    "twist_kicker": "TWO-VOICE ORGAN",
+    "twist_main": "COMPLEX SYRINX MUSCLES",
+    "cta_kicker": "FAVORITE IMITATOR?",
+    "cta_main": "Subscribe to @WildWondersDaily_Suraj",
+    "p1_imgs": [
+      "wwd_mountain_ibex.jpg",
+      "wwd_snow_leopard.jpg",
+      "wwd_ocean_deep.jpg"
+    ],
+    "p2_imgs": [
+      "wwd_arctic_polar.jpg",
+      "wwd_ocean_deep.jpg"
+    ],
+    "visual_queries": [
+      "superb lyrebird",
+      "lyrebird",
+      "Australian rainforest",
+      "songbird",
+      "forest canopy",
+      "host"
+    ],
+    "danger_words": [
+      "fake",
+      "fool",
+      "chainsaw"
+    ],
+    "clue_words": [
+      "lyrebird",
+      "sound",
+      "syrinx",
+      "mimic"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "wildwonders",
+      "follow"
+    ],
+    "yt_tags": [
+      "lyrebird",
+      "bird mimic",
+      "australia wildlife",
+      "animals",
+      "wildwonders",
+      "shorts"
+    ],
+    "yt_title": "The Forest Bird That Sounds Exactly Like a Chainsaw and Camera",
+    "yt_description": "If you hear a camera shutter or power tool deep in an Australian forest, look up—it might be a superb lyrebird performing a 100% realistic imitation.\n\n#lyrebird #birds #wildlife #nature #shorts",
+    "beats": {
+      "hook": {
+        "text": "Ever heard a camera shutter or chainsaw in a quiet forest and seen nobody there?"
+      },
+      "setup": {
+        "text": "You might be getting fooled by Australia's superb lyrebird, the most accurate sound mimic on Earth."
+      },
+      "escalate": {
+        "text": "It copies car alarms, crying babies, crying dogs, and over twenty neighboring bird songs effortlessly."
+      },
+      "panic": {
+        "text": "While most birds struggle to copy simple whistles, this one layers complex background echoes too."
+      },
+      "twist": {
+        "text": "Its specialized syrinx voice box gives it two independent sound tracks, like a built-in forest studio."
+      },
+      "cta": {
+        "text": "Which sound would shock you most in the wild? Comment below and subscribe to Wild Wonders Daily."
+      }
+    }
+  },
+  {
+    "id": "wwd_mimic_octopus_disguise",
+    "lang": "en",
+    "theme": "wildlife",
+    "scenes_dir": "wildwonders_scenes",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "host_badge": "SURAJ • WILD WONDERS DAILY",
+    "logo_img": "channel_logo.jpg",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "15",
+    "seed": 605,
+    "hook_pill": "FIFTEEN DISGUISES",
+    "setup_pill": "IT ACTS LIKE A SNAKE",
+    "escalate_pill": "SHAPESHIFTING BRAIN",
+    "panic_pill": "OUTSMARTING HUNTERS",
+    "twist_kicker": "INTELLIGENT COPYCAT",
+    "twist_main": "PICKS THE RIGHT ENEMY",
+    "cta_kicker": "SCARIEST DISGUISE?",
+    "cta_main": "Subscribe to @WildWondersDaily_Suraj",
+    "p1_imgs": [
+      "wwd_mountain_ibex.jpg",
+      "wwd_snow_leopard.jpg",
+      "wwd_ocean_deep.jpg"
+    ],
+    "p2_imgs": [
+      "wwd_arctic_polar.jpg",
+      "wwd_ocean_deep.jpg"
+    ],
+    "visual_queries": [
+      "mimic octopus",
+      "lionfish",
+      "sea snake",
+      "coral reef",
+      "octopus",
+      "host"
+    ],
+    "danger_words": [
+      "venomous",
+      "predator",
+      "attack"
+    ],
+    "clue_words": [
+      "octopus",
+      "disguise",
+      "snake",
+      "shape"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "wildwonders",
+      "follow"
+    ],
+    "yt_tags": [
+      "mimic octopus",
+      "ocean creatures",
+      "marine life",
+      "wildlife",
+      "wildwonders",
+      "shorts"
+    ],
+    "yt_title": "The Octopus That Turns Into a Sea Snake, Lionfish, and Flatfish",
+    "yt_description": "Camouflage is common in the ocean, yet the mimic octopus goes further—changing both its color AND body shape to impersonate deadly predators.\n\n#octopus #ocean #wildlife #marinebiology #shorts",
+    "beats": {
+      "hook": {
+        "text": "What if one animal could switch disguises between a venomous sea snake, lionfish, and flatfish?"
+      },
+      "setup": {
+        "text": "Most sea creatures hide by blending into sand, which fails the second they move out in open water."
+      },
+      "escalate": {
+        "text": "The mimic octopus solves that by changing its skin stripes, posture, and swimming speed simultaneously."
+      },
+      "panic": {
+        "text": "When damselfish attack it, it buries six arms and waves the last two like a deadly banded sea snake."
+      },
+      "twist": {
+        "text": "Scientists discovered it chooses a different disguise depending on which exact predator is hunting it."
+      },
+      "cta": {
+        "text": "Would you spot this shapeshifter underwater? Comment yes or no and subscribe to Wild Wonders Daily."
+      }
+    }
+  },
+  {
+    "id": "wwd_pistol_shrimp_sun_snap",
+    "lang": "en",
+    "theme": "wildlife",
+    "scenes_dir": "wildwonders_scenes",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "host_badge": "SURAJ • WILD WONDERS DAILY",
+    "logo_img": "channel_logo.jpg",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "15",
+    "seed": 606,
+    "hook_pill": "HOTTER THAN THE SUN?",
+    "setup_pill": "TINY THUMB-SIZED CLAW",
+    "escalate_pill": "218-DECIBEL SHOCKWAVE",
+    "panic_pill": "HOW LIGHT APPEARS",
+    "twist_kicker": "CAVITATION IMPLOSION",
+    "twist_main": "SOUND WAVE STUNS PREY",
+    "cta_kicker": "SMALLEST BEAST, BIGGEST POWER?",
+    "cta_main": "Subscribe to @WildWondersDaily_Suraj",
+    "p1_imgs": [
+      "wwd_mountain_ibex.jpg",
+      "wwd_snow_leopard.jpg",
+      "wwd_ocean_deep.jpg"
+    ],
+    "p2_imgs": [
+      "wwd_arctic_polar.jpg",
+      "wwd_ocean_deep.jpg"
+    ],
+    "visual_queries": [
+      "snapping shrimp",
+      "coral reef underwater",
+      "ocean bubble",
+      "marine crustacean",
+      "lobster claw",
+      "host"
+    ],
+    "danger_words": [
+      "shockwave",
+      "implodes",
+      "flash"
+    ],
+    "clue_words": [
+      "shrimp",
+      "bubble",
+      "sun",
+      "decibel"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "wildwonders",
+      "follow"
+    ],
+    "yt_tags": [
+      "pistol shrimp",
+      "snapping shrimp",
+      "ocean facts",
+      "wildlife",
+      "wildwonders",
+      "shorts"
+    ],
+    "yt_title": "The Tiny Shrimp Whose Claw Creates a Bubble Hotter Than the Sun",
+    "yt_description": "The snapping shrimp is smaller than your thumb—yet closing its claw creates a collapsing cavitation bubble flashing with heat and a 218-decibel shockwave.\n\n#pistolshrimp #ocean #science #wildlife #shorts",
+    "beats": {
+      "hook": {
+        "text": "Can a shrimp smaller than your thumb really create a flash hotter than the surface of the Sun?"
+      },
+      "setup": {
+        "text": "It sounds like science fiction, yet the pistol shrimp snaps its oversized claw at sixty miles per hour."
+      },
+      "escalate": {
+        "text": "That sudden jet of water rips open a low-pressure vacuum bubble that immediately collapses violently."
+      },
+      "panic": {
+        "text": "The implosion blasts a two hundred eighteen decibel shockwave loud enough to confuse passing submarines."
+      },
+      "twist": {
+        "text": "For a split microsecond, extreme compression heats the collapsing gas past four thousand seven hundred degrees."
+      },
+      "cta": {
+        "text": "Does the ocean hide even wilder physics? Comment below and subscribe to Wild Wonders Daily."
+      }
+    }
+  },
+  {
+    "id": "wwd_owl_silent_flight",
+    "lang": "en",
+    "theme": "wildlife",
+    "scenes_dir": "wildwonders_scenes",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "host_badge": "SURAJ • WILD WONDERS DAILY",
+    "logo_img": "channel_logo.jpg",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "15",
+    "seed": 607,
+    "hook_pill": "ZERO SOUND FLIGHT",
+    "setup_pill": "QUIETER THAN A WHISPER",
+    "escalate_pill": "SERRATED WING COMBS",
+    "panic_pill": "MICE NEVER HEAR IT",
+    "twist_kicker": "NATURAL STEALTH TECH",
+    "twist_main": "ENGINEERS COPY OWLS",
+    "cta_kicker": "COOLEST STEALTH ANIMAL?",
+    "cta_main": "Subscribe to @WildWondersDaily_Suraj",
+    "p1_imgs": [
+      "wwd_mountain_ibex.jpg",
+      "wwd_snow_leopard.jpg",
+      "wwd_ocean_deep.jpg"
+    ],
+    "p2_imgs": [
+      "wwd_arctic_polar.jpg",
+      "wwd_ocean_deep.jpg"
+    ],
+    "visual_queries": [
+      "barn owl",
+      "owl in flight",
+      "owl feathers",
+      "night forest",
+      "snowy owl",
+      "host"
+    ],
+    "danger_words": [
+      "silent",
+      "stealth",
+      "prey"
+    ],
+    "clue_words": [
+      "owl",
+      "feathers",
+      "comb",
+      "noise"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "wildwonders",
+      "follow"
+    ],
+    "yt_tags": [
+      "barn owl",
+      "silent flight",
+      "wildlife facts",
+      "birds of prey",
+      "wildwonders",
+      "shorts"
+    ],
+    "yt_title": "Why You Cannot Hear an Owl Flying 2 Feet Over Your Head",
+    "yt_description": "Microphones barely register a barn owl gliding inches away—its serrated wing combs shred air turbulence into near-total silence.\n\n#owl #birds #wildlife #nature #shorts",
+    "beats": {
+      "hook": {
+        "text": "Why can an owl glide two feet right over your head and make zero audible sound?"
+      },
+      "setup": {
+        "text": "Every other large bird flaps loudly because air crashes off stiff feathers into noisy swirling eddies."
+      },
+      "escalate": {
+        "text": "Scientists flew barn owls directly over studio microphones and the needle barely moved above silence."
+      },
+      "panic": {
+        "text": "Even its prey, which hears rustling grass twenty feet away, detects nothing until impact."
+      },
+      "twist": {
+        "text": "Microscopic comb teeth on its front wing edge break noisy wind into silent tiny streams, inspiring jet wings."
+      },
+      "cta": {
+        "text": "Which stealth hunter wins: owl or snow leopard? Comment below and subscribe to Wild Wonders Daily."
+      }
+    }
+  },
+  {
+    "id": "wwd_bombardier_beetle_cannon",
+    "lang": "en",
+    "theme": "wildlife",
+    "scenes_dir": "wildwonders_scenes",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "host_badge": "SURAJ • WILD WONDERS DAILY",
+    "logo_img": "channel_logo.jpg",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "15",
+    "seed": 608,
+    "hook_pill": "BOILING 100°C SPRAY",
+    "setup_pill": "TWO SAFE CHEMICALS",
+    "escalate_pill": "500 PULSES A SECOND",
+    "panic_pill": "WHY IT DOESN'T EXPLODE",
+    "twist_kicker": "MICRO ROCKET VALVE",
+    "twist_main": "SWIVELS 270 DEGREES",
+    "cta_kicker": "TOUGHEST TINY DEFENDER?",
+    "cta_main": "Subscribe to @WildWondersDaily_Suraj",
+    "p1_imgs": [
+      "wwd_mountain_ibex.jpg",
+      "wwd_snow_leopard.jpg",
+      "wwd_ocean_deep.jpg"
+    ],
+    "p2_imgs": [
+      "wwd_arctic_polar.jpg",
+      "wwd_ocean_deep.jpg"
+    ],
+    "visual_queries": [
+      "bombardier beetle",
+      "carabid beetle",
+      "insect macro",
+      "forest floor leaf",
+      "beetle",
+      "host"
+    ],
+    "danger_words": [
+      "boiling",
+      "explosion",
+      "acid"
+    ],
+    "clue_words": [
+      "beetle",
+      "chamber",
+      "valve",
+      "spray"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "wildwonders",
+      "follow"
+    ],
+    "yt_tags": [
+      "bombardier beetle",
+      "insects",
+      "wildlife facts",
+      "nature",
+      "wildwonders",
+      "shorts"
+    ],
+    "yt_title": "The Tiny Beetle That Shoots Boiling 100°C Acid From Its Tail",
+    "yt_description": "When predators grab a bombardier beetle, it mixes two safe chemicals in an internal combustion chamber and blasts boiling spray 500 times per second.\n\n#beetle #insects #wildlife #nature #shorts",
+    "beats": {
+      "hook": {
+        "text": "How does a half-inch beetle fire boiling one hundred degree chemical spray without exploding inside?"
+      },
+      "setup": {
+        "text": "Most insects just run or play dead, yet the bombardier beetle carries a living miniature rocket chamber."
+      },
+      "escalate": {
+        "text": "It stores two harmless liquids separately until a spider, ant, or frog grabs hold of it."
+      },
+      "panic": {
+        "text": "The instant they mix, a violent reaction erupts at boiling heat with an audible popping blast."
+      },
+      "twist": {
+        "text": "A spring-loaded valve fires five hundred tiny pulses per second, cooling the chamber so it never melts."
+      },
+      "cta": {
+        "text": "Nature beat rocket engineers by millions of years—comment wow if you agree and subscribe to Wild Wonders Daily."
+      }
+    }
+  },
+  {
+    "id": "wwd_bar_tailed_godwit_flight",
+    "lang": "en",
+    "theme": "wildlife",
+    "scenes_dir": "wildwonders_scenes",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "host_badge": "SURAJ • WILD WONDERS DAILY",
+    "logo_img": "channel_logo.jpg",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "15",
+    "seed": 609,
+    "hook_pill": "8,400 MILES NONSTOP",
+    "setup_pill": "11 DAYS NO LANDING",
+    "escalate_pill": "ZERO FOOD OR WATER",
+    "panic_pill": "HOW IT STAYS AWAKE",
+    "twist_kicker": "SHRINKS ITS OWN ORGANS",
+    "twist_main": "HALF-BRAIN SLEEP MODE",
+    "cta_kicker": "MOST EXTREME JOURNEY?",
+    "cta_main": "Subscribe to @WildWondersDaily_Suraj",
+    "p1_imgs": [
+      "wwd_mountain_ibex.jpg",
+      "wwd_snow_leopard.jpg",
+      "wwd_ocean_deep.jpg"
+    ],
+    "p2_imgs": [
+      "wwd_arctic_polar.jpg",
+      "wwd_ocean_deep.jpg"
+    ],
+    "visual_queries": [
+      "bar-tailed godwit",
+      "Alaska coast",
+      "Tasmania ocean",
+      "migrating birds",
+      "shorebird",
+      "host"
+    ],
+    "danger_words": [
+      "exhausted",
+      "ocean",
+      "nonstop"
+    ],
+    "clue_words": [
+      "godwit",
+      "miles",
+      "organs",
+      "sleep"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "wildwonders",
+      "follow"
+    ],
+    "yt_tags": [
+      "bar-tailed godwit",
+      "bird migration",
+      "wildlife",
+      "records",
+      "wildwonders",
+      "shorts"
+    ],
+    "yt_title": "The Bird That Flies 8,400 Miles Nonstop Without Eating or Sleeping",
+    "yt_description": "A young bar-tailed godwit flew from Alaska to Tasmania—over 8,400 miles across open ocean for 11 straight days without touching land once.\n\n#birds #migration #wildlife #nature #shorts",
+    "beats": {
+      "hook": {
+        "text": "Could any living creature fly eight thousand four hundred miles across open ocean without landing once?"
+      },
+      "setup": {
+        "text": "If you get tired after one long flight, meet the bar-tailed godwit — nature's ultimate endurance athlete."
+      },
+      "escalate": {
+        "text": "Tracking tags recorded one bird flying nonstop from Alaska to Tasmania for eleven straight days."
+      },
+      "panic": {
+        "text": "That means zero stops for food, zero fresh water, and relentless ocean winds the entire way."
+      },
+      "twist": {
+        "text": "Before takeoff, it literally shrinks its own digestive organs to save weight and sleeps half a brain at a time."
+      },
+      "cta": {
+        "text": "Tag a friend who hates long flights and subscribe to Wild Wonders Daily for more wild records."
+      }
+    }
+  },
+  {
+    "id": "wwd_humpback_bubble_net",
+    "lang": "en",
+    "theme": "wildlife",
+    "scenes_dir": "wildwonders_scenes",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "host_badge": "SURAJ • WILD WONDERS DAILY",
+    "logo_img": "channel_logo.jpg",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "15",
+    "seed": 610,
+    "hook_pill": "UNDERWATER BUBBLE TRAP",
+    "setup_pill": "WHALE TEAM STRATEGY",
+    "escalate_pill": "SPIRAL WALL OF AIR",
+    "panic_pill": "ONE GIANT GULP",
+    "twist_kicker": "TAUGHT NOT INSTINCT",
+    "twist_main": "WHALE CULTURE EXISTS",
+    "cta_kicker": "SMARTEST OCEAN ANIMAL?",
+    "cta_main": "Subscribe to @WildWondersDaily_Suraj",
+    "p1_imgs": [
+      "wwd_mountain_ibex.jpg",
+      "wwd_snow_leopard.jpg",
+      "wwd_ocean_deep.jpg"
+    ],
+    "p2_imgs": [
+      "wwd_arctic_polar.jpg",
+      "wwd_ocean_deep.jpg"
+    ],
+    "visual_queries": [
+      "humpback whale",
+      "whale breaching",
+      "ocean pod",
+      "Alaska fjord",
+      "school of fish",
+      "host"
+    ],
+    "danger_words": [
+      "trap",
+      "panic",
+      "engulf"
+    ],
+    "clue_words": [
+      "whale",
+      "bubbles",
+      "spiral",
+      "culture"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "wildwonders",
+      "follow"
+    ],
+    "yt_tags": [
+      "humpback whale",
+      "bubble net feeding",
+      "ocean wildlife",
+      "whales",
+      "wildwonders",
+      "shorts"
+    ],
+    "yt_title": "The Genius Bubble-Net Trap Humpback Whales Use Together",
+    "yt_description": "Instead of chasing tiny fish alone, humpback whales cooperate to blow a spiraling cylinder of bubbles that herds thousands of fish into a single dinner ball.\n\n#whale #ocean #wildlife #nature #shorts",
+    "beats": {
+      "hook": {
+        "text": "Why do humpback whales swim in tight spirals underwater blowing massive curtains of silver bubbles?"
+      },
+      "setup": {
+        "text": "Fish are fast and scattered, making solo chasing a huge waste of energy for a thirty-ton whale."
+      },
+      "escalate": {
+        "text": "So pods split into roles — one whale screams a booming call to push fish upward while another rings them in air."
+      },
+      "panic": {
+        "text": "Terrified herring refuse to cross the wall of rising bubbles, packing tightly into one helpless sphere."
+      },
+      "twist": {
+        "text": "This trick is not even genetic instinct — older whales actively teach younger ones like real human culture."
+      },
+      "cta": {
+        "text": "Whales or dolphins — which is smarter? Comment below and subscribe to Wild Wonders Daily."
+      }
+    }
+  },
+  {
+    "id": "wwd_archerfish_water_sniper",
+    "lang": "en",
+    "theme": "wildlife",
+    "scenes_dir": "wildwonders_scenes",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "host_badge": "SURAJ • WILD WONDERS DAILY",
+    "logo_img": "channel_logo.jpg",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "15",
+    "seed": 611,
+    "hook_pill": "UNDERWATER SNIPER",
+    "setup_pill": "LIGHT BENDS IN WATER",
+    "escalate_pill": "SIX-FOOT WATER BULLET",
+    "panic_pill": "ONE SHOT, ONE BUG",
+    "twist_kicker": "BUILT-IN PHYSICS BRAIN",
+    "twist_main": "ADJUSTS JET POWER",
+    "cta_kicker": "CRAZIEST AIM IN NATURE?",
+    "cta_main": "Subscribe to @WildWondersDaily_Suraj",
+    "p1_imgs": [
+      "wwd_mountain_ibex.jpg",
+      "wwd_snow_leopard.jpg",
+      "wwd_ocean_deep.jpg"
+    ],
+    "p2_imgs": [
+      "wwd_arctic_polar.jpg",
+      "wwd_ocean_deep.jpg"
+    ],
+    "visual_queries": [
+      "archerfish",
+      "mangrove swamp",
+      "tropical river",
+      "insect on leaf",
+      "fish underwater",
+      "host"
+    ],
+    "danger_words": [
+      "sniper",
+      "target",
+      "misses"
+    ],
+    "clue_words": [
+      "archerfish",
+      "refraction",
+      "light",
+      "aim"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "wildwonders",
+      "follow"
+    ],
+    "yt_tags": [
+      "archerfish",
+      "animal intelligence",
+      "wildlife facts",
+      "fish",
+      "wildwonders",
+      "shorts"
+    ],
+    "yt_title": "The Fish That Solves Light Physics to Snipe Bugs Off Leaves",
+    "yt_description": "Light bends when it enters water, making objects above the surface appear in the wrong place—yet archerfish calculate the exact refraction and hit bugs in one shot.\n\n#archerfish #wildlife #physics #nature #shorts",
+    "beats": {
+      "hook": {
+        "text": "How does a fish with a pea-sized brain solve light refraction physics to snipe bugs off tree leaves?"
+      },
+      "setup": {
+        "text": "Try poking a straw in water and it looks bent — that optical illusion ruins most animals' aim immediately."
+      },
+      "escalate": {
+        "text": "Yet the archerfish shoots pressurized jets of water up to six feet into the air with dead-center accuracy."
+      },
+      "panic": {
+        "text": "It even fires harder at heavy beetles and softer at light flies so the jet peaks right on impact."
+      },
+      "twist": {
+        "text": "Scientists found they even memorize and recognize individual human faces just like primates do."
+      },
+      "cta": {
+        "text": "Could you hit a moving target through bent light? Comment below and subscribe to Wild Wonders Daily."
+      }
+    }
+  },
+  {
+    "id": "wwd_wood_frog_freezes_solid",
+    "lang": "en",
+    "theme": "wildlife",
+    "scenes_dir": "wildwonders_scenes",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "host_badge": "SURAJ • WILD WONDERS DAILY",
+    "logo_img": "channel_logo.jpg",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "15",
+    "seed": 612,
+    "hook_pill": "ZERO HEARTBEAT FOR MONTHS",
+    "setup_pill": "65% FROZEN SOLID",
+    "escalate_pill": "CRYSTAL ICE ARMOR",
+    "panic_pill": "HOW IT SURVIVES DEATH",
+    "twist_kicker": "NATURAL ANTIFREEZE",
+    "twist_main": "SUGAR FLOODS ITS CELLS",
+    "cta_kicker": "REAL-LIFE SUPERPOWER?",
+    "cta_main": "Subscribe to @WildWondersDaily_Suraj",
+    "p1_imgs": [
+      "wwd_mountain_ibex.jpg",
+      "wwd_snow_leopard.jpg",
+      "wwd_ocean_deep.jpg"
+    ],
+    "p2_imgs": [
+      "wwd_arctic_polar.jpg",
+      "wwd_ocean_deep.jpg"
+    ],
+    "visual_queries": [
+      "wood frog",
+      "Lithobates sylvaticus",
+      "frozen forest",
+      "snowy pond",
+      "frog",
+      "host"
+    ],
+    "danger_words": [
+      "frozen",
+      "death",
+      "stopped"
+    ],
+    "clue_words": [
+      "frog",
+      "glucose",
+      "heart",
+      "spring"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "wildwonders",
+      "follow"
+    ],
+    "yt_tags": [
+      "wood frog",
+      "frozen animal",
+      "wildlife facts",
+      "nature",
+      "wildwonders",
+      "shorts"
+    ],
+    "yt_title": "The Frog That Freezes Completely Solid — Then Wakes Up in Spring",
+    "yt_description": "Up to 65% of the wood frog's body water turns to ice, its heart stops beating for months, and yet it thaws back to life every single spring.\n\n#woodfrog #wildlife #science #nature #shorts",
+    "beats": {
+      "hook": {
+        "text": "What if your heart stopped completely for seven months, your body froze solid, and you just woke up?"
+      },
+      "setup": {
+        "text": "For almost every animal, ice crystals shred living cells apart like tiny glass blades within minutes."
+      },
+      "escalate": {
+        "text": "Yet every winter in Alaska, the wood frog stops breathing and freezes hard as a rock beneath dead leaves."
+      },
+      "panic": {
+        "text": "Up to sixty-five percent of the water inside its body turns into literal ice between its cells."
+      },
+      "twist": {
+        "text": "Its liver floods every cell with thick glucose syrup acting like natural antifreeze until warm spring melts it."
+      },
+      "cta": {
+        "text": "Should scientists study this frog for organ transplants? Comment yes or no and subscribe to Wild Wonders Daily."
+      }
+    }
+  },
+  {
+    "id": "wwd_leafcutter_ant_farms",
+    "lang": "en",
+    "theme": "wildlife",
+    "scenes_dir": "wildwonders_scenes",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "host_badge": "SURAJ • WILD WONDERS DAILY",
+    "logo_img": "channel_logo.jpg",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "15",
+    "seed": 613,
+    "hook_pill": "THEY DON'T EAT LEAVES",
+    "setup_pill": "50-MILLION-YEAR FARMS",
+    "escalate_pill": "UNDERGROUND CITIES",
+    "panic_pill": "ANT ANTIBIOTICS?",
+    "twist_kicker": "FIRST FARMERS ON EARTH",
+    "twist_main": "COMPOST & FUNGUS",
+    "cta_kicker": "SMARTER THAN WE THINK?",
+    "cta_main": "Subscribe to @WildWondersDaily_Suraj",
+    "p1_imgs": [
+      "wwd_mountain_ibex.jpg",
+      "wwd_snow_leopard.jpg",
+      "wwd_ocean_deep.jpg"
+    ],
+    "p2_imgs": [
+      "wwd_arctic_polar.jpg",
+      "wwd_ocean_deep.jpg"
+    ],
+    "visual_queries": [
+      "leafcutter ant",
+      "Atta cephalotes",
+      "tropical leaf",
+      "rainforest floor",
+      "ant colony",
+      "host"
+    ],
+    "danger_words": [
+      "toxic",
+      "fungus",
+      "colony"
+    ],
+    "clue_words": [
+      "ant",
+      "leaves",
+      "farm",
+      "antibiotics"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "wildwonders",
+      "follow"
+    ],
+    "yt_tags": [
+      "leafcutter ant",
+      "ant colony",
+      "wildlife facts",
+      "nature",
+      "wildwonders",
+      "shorts"
+    ],
+    "yt_title": "Leafcutter Ants Don't Actually Eat Leaves — Here Is What They Do",
+    "yt_description": "Watching thousands of ants carry giant leaves looks obvious—until you learn those leaves feed an underground fungus farm that predates human agriculture by 50 million years.\n\n#ants #wildlife #nature #insects #shorts",
+    "beats": {
+      "hook": {
+        "text": "Stop thinking leafcutter ants eat the leaves they carry — they actually cannot digest them at all."
+      },
+      "setup": {
+        "text": "Everyone sees ants marching across the jungle floor with green banners and assumes it is lunch."
+      },
+      "escalate": {
+        "text": "Down inside giant underground cities, worker ants chew those leaves into wet fertilizer mulch instead."
+      },
+      "panic": {
+        "text": "They feed that mulch to a sacred fungus crop that feeds millions of larvae inside climate-controlled rooms."
+      },
+      "twist": {
+        "text": "Even wilder, these ants grow natural antibiotic bacteria on their chests to protect their farm from mold."
+      },
+      "cta": {
+        "text": "Humans farmed for ten thousand years — ants did it for fifty million. Comment below and subscribe to Wild Wonders Daily."
+      }
+    }
+  },
+  {
+    "id": "wwd_platypus_biofluorescence",
+    "lang": "en",
+    "theme": "wildlife",
+    "scenes_dir": "wildwonders_scenes",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "host_badge": "SURAJ • WILD WONDERS DAILY",
+    "logo_img": "channel_logo.jpg",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "15",
+    "seed": 614,
+    "hook_pill": "IT GLOWS NEON BLUE",
+    "setup_pill": "VENOM, BILL & NO STOMACH",
+    "escalate_pill": "SECRET UV FUR",
+    "panic_pill": "WHY NOBODY KNEW",
+    "twist_kicker": "ELECTRIC SIXTH SENSE",
+    "twist_main": "HUNTS WITH EYES SHUT",
+    "cta_kicker": "WEIRDEST ANIMAL ALIVE?",
+    "cta_main": "Subscribe to @WildWondersDaily_Suraj",
+    "p1_imgs": [
+      "wwd_mountain_ibex.jpg",
+      "wwd_snow_leopard.jpg",
+      "wwd_ocean_deep.jpg"
+    ],
+    "p2_imgs": [
+      "wwd_arctic_polar.jpg",
+      "wwd_ocean_deep.jpg"
+    ],
+    "visual_queries": [
+      "platypus",
+      "Ornithorhynchus anatinus",
+      "Australian creek",
+      "river bank",
+      "mammal",
+      "host"
+    ],
+    "danger_words": [
+      "venomous",
+      "glows",
+      "hidden"
+    ],
+    "clue_words": [
+      "platypus",
+      "ultraviolet",
+      "fur",
+      "electric"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "wildwonders",
+      "follow"
+    ],
+    "yt_tags": [
+      "platypus",
+      "biofluorescence",
+      "australia wildlife",
+      "animals",
+      "wildwonders",
+      "shorts"
+    ],
+    "yt_title": "Why the Platypus Glows Bright Cyan Under Ultraviolet Light",
+    "yt_description": "As if venomous spurs and electroreception weren't weird enough, biologists shining UV light on a platypus discovered its brown fur glows bright blue-green.\n\n#platypus #wildlife #nature #australia #shorts",
+    "beats": {
+      "hook": {
+        "text": "Just when you thought the platypus could not get stranger, shine ultraviolet light on its brown fur."
+      },
+      "setup": {
+        "text": "This mammal lays eggs, carries venomous ankle spurs, sweats milk, and does not even have a stomach."
+      },
+      "escalate": {
+        "text": "Under UV light, scientists were stunned to watch its dark coat light up bright glowing blue-green."
+      },
+      "panic": {
+        "text": "When it dives underwater, it shuts its eyes, ears, and nostrils completely blind in pitch-black rivers."
+      },
+      "twist": {
+        "text": "Its duck-like bill senses faint electric pulses from shrinking shrimp muscles, hunting purely by electricity."
+      },
+      "cta": {
+        "text": "Name a weirder animal than the platypus in the comments and subscribe to Wild Wonders Daily."
+      }
+    }
+  },
+  {
+    "id": "wwd_harpy_eagle_grizzly_talons",
+    "lang": "en",
+    "theme": "wildlife",
+    "scenes_dir": "wildwonders_scenes",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "host_badge": "SURAJ • WILD WONDERS DAILY",
+    "logo_img": "channel_logo.jpg",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "15",
+    "seed": 615,
+    "hook_pill": "BIGGER THAN BEAR CLAWS",
+    "setup_pill": "530 PSI GRIP FORCE",
+    "escalate_pill": "AMAZON APEX HUNTER",
+    "panic_pill": "HOW IT FLIES IN TREES",
+    "twist_kicker": "SHORT STUBBY WINGS",
+    "twist_main": "STEERS LIKE A DRONE",
+    "cta_kicker": "STRONGEST BIRD ALIVE?",
+    "cta_main": "Subscribe to @WildWondersDaily_Suraj",
+    "p1_imgs": [
+      "wwd_mountain_ibex.jpg",
+      "wwd_snow_leopard.jpg",
+      "wwd_ocean_deep.jpg"
+    ],
+    "p2_imgs": [
+      "wwd_arctic_polar.jpg",
+      "wwd_ocean_deep.jpg"
+    ],
+    "visual_queries": [
+      "harpy eagle",
+      "Harpia harpyja",
+      "Amazon canopy",
+      "sloth tree",
+      "eagle talons",
+      "host"
+    ],
+    "danger_words": [
+      "crushing",
+      "grip",
+      "talons"
+    ],
+    "clue_words": [
+      "harpy",
+      "eagle",
+      "bear",
+      "sloth"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "wildwonders",
+      "follow"
+    ],
+    "yt_tags": [
+      "harpy eagle",
+      "largest eagles",
+      "wildlife facts",
+      "birds of prey",
+      "wildwonders",
+      "shorts"
+    ],
+    "yt_title": "The Eagle Whose Talons Are Bigger Than a Grizzly Bear's Claws",
+    "yt_description": "The harpy eagle silently weaves between giant rainforest branches with 5-inch talons strong enough to snap steel-like bones and lift sloths straight off tree limbs.\n\n#harpyeagle #eagles #wildlife #nature #shorts",
+    "beats": {
+      "hook": {
+        "text": "Did you know an eagle in the Amazon grows talons thicker and longer than a grizzly bear's claws?"
+      },
+      "setup": {
+        "text": "Most massive birds need wide open skies to soar, which would crash them instantly inside dense rainforests."
+      },
+      "escalate": {
+        "text": "The harpy eagle packs five-inch curving talons delivering over five hundred pounds of crushing grip pressure."
+      },
+      "panic": {
+        "text": "It snatches full-grown sloths and monkeys right off swaying branches without slowing down."
+      },
+      "twist": {
+        "text": "Short, broad wings let it thread between tight tree trunks like a maneuverable heavy-lift drone."
+      },
+      "cta": {
+        "text": "Harpy eagle vs golden eagle — who rules the skies? Comment below and subscribe to Wild Wonders Daily."
+      }
     }
   }
 ]
