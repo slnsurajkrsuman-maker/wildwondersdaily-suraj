@@ -166,6 +166,17 @@
       "publish_verified": true,
       "verified_via": "youtube_videos_insert_api",
       "published_at_utc": "2026-12-24T07:43:28.959124+00:00"
+    },
+    {
+      "topic_id": "wwd_axolotl_regrow_brain",
+      "mode": "short",
+      "yt_title": "Why the Axolotl Can Regrow Its Own Heart, Limbs, and Brain",
+      "youtube_video_id": "8zNmPbMdw4I",
+      "youtube_url": "https://www.youtube.com/watch?v=8zNmPbMdw4I",
+      "privacy": "public",
+      "publish_verified": true,
+      "verified_via": "youtube_videos_insert_api",
+      "published_at_utc": "2026-12-24T15:20:16.579552+00:00"
     }
   ]
 }
