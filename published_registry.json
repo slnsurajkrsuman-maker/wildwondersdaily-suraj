@@ -155,6 +155,17 @@
       "publish_verified": true,
       "verified_via": "youtube_videos_insert_api",
       "published_at_utc": "2026-12-23T15:23:24.288589+00:00"
+    },
+    {
+      "topic_id": "wwd_electric_eel_860v",
+      "mode": "short",
+      "yt_title": "How an Electric Eel Fires 860 Volts Without Shocking Itself",
+      "youtube_video_id": "mBmXRDg1UcI",
+      "youtube_url": "https://www.youtube.com/watch?v=mBmXRDg1UcI",
+      "privacy": "public",
+      "publish_verified": true,
+      "verified_via": "youtube_videos_insert_api",
+      "published_at_utc": "2026-12-24T07:43:28.959124+00:00"
     }
   ]
 }
